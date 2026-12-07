@@ -13,7 +13,7 @@
  * Thème changé : WooCommerce revient au menu déroulant, les couleurs restent sur les termes.
  * Le type natif « Couleur / image » de WooCommerce (wc-visual) est réservé aux thèmes en blocs.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

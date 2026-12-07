@@ -6,7 +6,7 @@
  * section globale placée à l'emplacement « Footer », que le thème enveloppe
  * dans la balise <footer>.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

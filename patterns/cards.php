@@ -6,7 +6,7 @@
  * Description: Trois cartes en grille, apparition en cascade.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

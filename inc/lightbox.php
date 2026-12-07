@@ -5,7 +5,7 @@
  * les liens vers une image ou une vidéo d'un texte, et par les galeries.
  * Le script ne se charge que sur les pages qui en ont besoin.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

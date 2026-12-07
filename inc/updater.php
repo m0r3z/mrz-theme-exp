@@ -5,7 +5,7 @@
  * Chaque site voit « Mise à jour disponible » dans son admin et dans ManageWP
  * dès qu'une release GitHub porte une version supérieure à celle de style.css.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

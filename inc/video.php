@@ -5,7 +5,7 @@
  * Pas de vidéo sur mobile par défaut, ni si le visiteur limite les animations ou
  * économise ses données : l'image reste seule.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

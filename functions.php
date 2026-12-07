@@ -4,7 +4,7 @@
  *
  * Ce fichier ne contient aucune logique : chaque fonctionnalité vit dans inc/.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

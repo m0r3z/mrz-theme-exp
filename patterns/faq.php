@@ -6,7 +6,7 @@
  * Description: Accordéon, un seul élément ouvert à la fois.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

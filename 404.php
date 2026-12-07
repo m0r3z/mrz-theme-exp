@@ -2,7 +2,7 @@
 /**
  * 404 : affiche la page choisie dans le Customizer, avec le vrai statut 404.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,7 +2,7 @@
 /**
  * Intégration WooCommerce : uniquement hooks et CSS, aucune surcharge de template.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,6 +2,8 @@
 
 Thème WordPress classique de l'Agence Double A (dossier `mrz-theme-exp`), construit sur l'éditeur de blocs (Gutenberg). Jusqu'à la 0.20, il reposait sur un constructeur ACF : la construction part désormais du natif. Le guide d'utilisation est dans `README.md`.
 
+**Un seul thème.** « MRZ Theme » n'est que le nom court de MRZ Theme Experience. Le thème `mrz-theme` (dépôt `m0r3z/mrz-theme`, versions 0.1.x) n'existe plus : il est devenu cette 1.0.0, et son dépôt est archivé. Les noms internes gardent `mrz-theme` (compositions `mrz-theme/…`, catégorie `mrz-theme`, handles, fonctions `mrz_theme_`) : ils désignent ce thème, pas un autre.
+
 ## Principes
 - **Pages en blocs** : tout le contenu est dans `post_content` (pages, page des articles, Boutique, page 404, sections globales).
 - **ACF ne construit jamais une page.** Il sert seulement aux données d'un site (types de contenu, taxonomies, champs des fiches), en JSON dans `acf-json/` de l'enfant (`docs/ia/integrations.md`). Le thème ne dépend d'aucune extension.

@@ -2,7 +2,7 @@
 /**
  * Article seul et CPT : parts/content/single-{post_type}.php, sinon single.php.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

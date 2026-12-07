@@ -4,7 +4,7 @@
  * du cœur (animation, parallaxe) et retouches de leur rendu (vidéo de fond, icônes,
  * chiffres clés, accordéon, titres dans un menu, balises du footer).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

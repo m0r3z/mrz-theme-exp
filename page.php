@@ -2,7 +2,7 @@
 /**
  * Page : ses blocs, en pleine largeur. Une page n'affiche jamais son titre : son contenu porte son propre h1.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

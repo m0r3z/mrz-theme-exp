@@ -2,7 +2,7 @@
 /**
  * Header centré : logo au-dessus, menu en dessous.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

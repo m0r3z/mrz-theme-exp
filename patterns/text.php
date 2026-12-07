@@ -6,7 +6,7 @@
  * Description: Surtitre, titre, texte et deux boutons.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

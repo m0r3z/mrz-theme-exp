@@ -14,7 +14,7 @@
  * Le nombre de cartes visibles se règle en CSS (--mrz-carousel-per-view, décimales
  * acceptées). Le script ne se charge que sur les pages qui ont un carrousel.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

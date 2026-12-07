@@ -2,7 +2,7 @@
 /**
  * Boutique, catégories et fiches produit WooCommerce.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

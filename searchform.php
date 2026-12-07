@@ -2,7 +2,7 @@
 /**
  * Formulaire de recherche.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

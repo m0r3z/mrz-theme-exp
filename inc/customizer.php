@@ -6,7 +6,7 @@
  * variables CSS. Les polices et le reste du design vivent dans les variables
  * de src/css/tokens.css, surchargées dans le style.css du thème enfant.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

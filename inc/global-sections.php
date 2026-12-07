@@ -6,7 +6,7 @@
  * Une section a un emplacement, une priorité et des conditions : sur tout le
  * site, seulement sur certains types de contenus ou pages, ou partout sauf sur eux.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

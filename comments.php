@@ -2,7 +2,7 @@
 /**
  * Commentaires.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

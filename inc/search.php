@@ -2,7 +2,7 @@
 /**
  * Recherche : portée choisie dans le Customizer.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

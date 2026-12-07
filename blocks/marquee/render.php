@@ -4,7 +4,7 @@
  * toujours affiché (RGAA 13.8), arrêt au survol et au focus, aucune animation si le visiteur
  * limite les animations. Apparence : variables --mrz-marquee-*.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  *
  * @var array    $attributes Réglages du bloc.
  * @var WP_Block $block      Bloc.

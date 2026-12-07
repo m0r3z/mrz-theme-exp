@@ -5,7 +5,7 @@
  * Les réglages restent dans le Customizer natif (aperçu en direct) : le menu
  * ouvre directement son panneau MRZ Theme.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

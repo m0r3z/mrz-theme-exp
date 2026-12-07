@@ -2,7 +2,7 @@
 /**
  * En-tête du site.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

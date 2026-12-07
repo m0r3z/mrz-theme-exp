@@ -8,7 +8,7 @@
  * Post Types: page
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

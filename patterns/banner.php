@@ -6,7 +6,7 @@
  * Description: Bannière en Couverture : titre principal, texte, deux boutons. Ajouter une image de fond dans les réglages de la Couverture.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

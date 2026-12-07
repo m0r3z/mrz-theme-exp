@@ -2,7 +2,7 @@
 /**
  * Valeurs par défaut des options du Customizer et accès centralisé.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

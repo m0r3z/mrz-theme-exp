@@ -4,7 +4,7 @@
  * (inc/carousel.php, assets/js/carousel.js). Diapositives par écran : 1 sur mobile, 2 en
  * tablette, le réglage du bloc sur grand écran.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  *
  * @var array    $attributes Réglages du bloc.
  * @var WP_Block $block      Bloc.

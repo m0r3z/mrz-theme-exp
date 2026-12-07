@@ -4,7 +4,7 @@
  * Deux dispositions (Customizer > MRZ Theme > Blog) : classique (titre, puis image à la
  * une) ou bannière (titre posé sur l'image, header transparent par-dessus).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -6,7 +6,7 @@
  * Description: Trois chiffres clés qui montent depuis 0.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

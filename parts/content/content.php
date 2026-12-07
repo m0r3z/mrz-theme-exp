@@ -2,7 +2,7 @@
 /**
  * Carte d'un article dans une liste.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

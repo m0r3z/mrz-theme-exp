@@ -3,7 +3,7 @@
  * Petits scripts des sections (sous-menu d'ancres, bandeau défilant, compteur) :
  * déclarés ici, chargés seulement par la section qui s'en sert (wp_enqueue_script).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

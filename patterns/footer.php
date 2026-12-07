@@ -6,7 +6,7 @@
  * Description: Footer en colonnes : phrase, bouton, réseaux, liens, ligne du bas. À placer dans une section globale à l’emplacement « Footer ».
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

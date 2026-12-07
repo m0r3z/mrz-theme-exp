@@ -3,7 +3,7 @@
  * Contenu en blocs : affichage d'un contenu hors de la boucle, premier bloc, image de fond
  * de la bannière d'article et animations au défilement.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

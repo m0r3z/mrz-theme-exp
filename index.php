@@ -4,7 +4,7 @@
  * Page des articles avec un contenu : il passe au-dessus de la liste et porte le h1
  * (inc/blog.php).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,7 +2,7 @@
 /**
  * Fonctions d'affichage utilisées par les templates.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

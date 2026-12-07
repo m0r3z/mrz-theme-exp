@@ -9,7 +9,7 @@
  *
  * Meta box WordPress classique, sans extension.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

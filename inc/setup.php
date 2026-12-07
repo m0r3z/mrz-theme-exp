@@ -2,7 +2,7 @@
 /**
  * Supports du thème, menus, zones de widgets.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

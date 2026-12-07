@@ -2,7 +2,7 @@
 /**
  * Header « bouton Menu à gauche » : logo et bouton Menu à gauche, menu et outils à droite.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

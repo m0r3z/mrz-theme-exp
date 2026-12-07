@@ -2,7 +2,7 @@
 /**
  * Éditeur de blocs : palette branchée sur le Customizer, styles du site dans l'éditeur, blocs proposés.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

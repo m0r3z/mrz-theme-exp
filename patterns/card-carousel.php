@@ -6,7 +6,7 @@
  * Description: Cartes qui défilent, trois par écran.
  * Viewport Width: 1400
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

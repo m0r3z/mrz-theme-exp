@@ -2,7 +2,7 @@
 /**
  * Chargement des CSS et JS.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

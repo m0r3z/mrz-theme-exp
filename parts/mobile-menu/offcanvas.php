@@ -3,7 +3,7 @@
  * Menu mobile : un seul balisage pour les quatre styles du Customizer
  * (panneau à droite, à gauche, plein écran, sous le header).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

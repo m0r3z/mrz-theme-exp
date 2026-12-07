@@ -3,7 +3,7 @@
  * Blog : réglages Customizer > MRZ Theme > Blog (article seul, liste des articles),
  * sections de la page des articles et catégories en cartouches.
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  */
 
 defined( 'ABSPATH' ) || exit;

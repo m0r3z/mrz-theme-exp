@@ -3,7 +3,7 @@
  * Bloc « Sous-menu d'ancres » : un lien par section de la page qui a une ancre HTML,
  * collé sous le header en option. Lien de la section à l'écran en aria-current (assets/js/anchors.js).
  *
- * @package mrz-theme
+ * @package mrz-theme-exp
  *
  * @var array    $attributes Réglages du bloc.
  * @var WP_Block $block      Bloc.
