@@ -611,7 +611,7 @@
 	}
 }
 
-.mrz-carousel__slide > * {
+.mrz-carousel__slide > :where(:not(.screen-reader-text)) {
 	height: 100%;
 	margin: 0;
 }
