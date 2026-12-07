@@ -1,6 +1,6 @@
 # Changelog
 
-## Non publié
+## 1.0.1 (07/12/2026)
 
 - Carrousel : les textes pour lecteurs d'écran placés dans une diapositive (ceux que WooCommerce ajoute aux cartes produit) ne prennent plus la hauteur de la carte. Ils dépassaient sous la piste, qui devenait défilable en hauteur : à la molette, le haut des cartes était coupé. La règle des blocs d'une diapositive (`height: 100%`, `margin: 0`) garde sa priorité : les réglages d'un enfant passent toujours devant.
 
