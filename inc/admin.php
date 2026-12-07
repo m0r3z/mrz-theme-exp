@@ -39,8 +39,8 @@ function mrz_theme_admin_menu_icon() {
  */
 function mrz_theme_admin_menu() {
 	add_menu_page(
-		__( 'MRZ Theme', 'mrz-theme' ),
-		__( 'MRZ Theme', 'mrz-theme' ),
+		__( 'MRZ Theme', 'mrz-theme-exp' ),
+		__( 'MRZ Theme', 'mrz-theme-exp' ),
 		'edit_theme_options',
 		mrz_theme_admin_menu_slug(),
 		'',
@@ -50,8 +50,8 @@ function mrz_theme_admin_menu() {
 
 	add_submenu_page(
 		mrz_theme_admin_menu_slug(),
-		__( 'Theme options', 'mrz-theme' ),
-		__( 'Theme options', 'mrz-theme' ),
+		__( 'Theme options', 'mrz-theme-exp' ),
+		__( 'Theme options', 'mrz-theme-exp' ),
 		'edit_theme_options',
 		mrz_theme_admin_menu_slug()
 	);
@@ -65,8 +65,8 @@ add_action( 'admin_menu', 'mrz_theme_admin_menu', 9 );
 function mrz_theme_admin_menu_patterns() {
 	add_submenu_page(
 		mrz_theme_admin_menu_slug(),
-		__( 'Patterns', 'mrz-theme' ),
-		__( 'Patterns', 'mrz-theme' ),
+		__( 'Patterns', 'mrz-theme-exp' ),
+		__( 'Patterns', 'mrz-theme-exp' ),
 		'edit_theme_options',
 		'site-editor.php?p=/pattern'
 	);

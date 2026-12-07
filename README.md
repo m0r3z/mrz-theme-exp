@@ -1,6 +1,6 @@
-# MRZ Theme
+# MRZ Theme Experience
 
-Thème WordPress classique et léger de l'Agence Double A. Il remplace Salient + WPBakery sur les nouveaux projets, et succède à MRZ Theme Experience (constructeur ACF), gelé pour les sites déjà construits avec lui.
+Thème WordPress classique et léger de l'Agence Double A. Il remplace Salient + WPBakery sur les nouveaux projets. Depuis la 1.0.0, il est construit sur l'éditeur de blocs : l'ancien constructeur ACF des versions 0.x est retiré.
 
 - **Éditeur de blocs (Gutenberg) verrouillé** : blocs du cœur aux couleurs du site, palette du Customizer, pas de couleur ni de taille libre. Le contenu reste du HTML dans `post_content` : il survit à un changement de thème ou de prestataire.
 - **Trois blocs sur mesure** (sous-menu d'ancres, bandeau défilant, carrousel), des styles de bloc (carte, chiffre clé, surtitre, icône, mosaïque, accordéon…) et des compositions prêtes à l'emploi, dont des modèles de page.
@@ -38,7 +38,7 @@ Aucun Node n'est nécessaire sur le serveur : le CSS compilé (`dist/main.css`) 
 
 ## Démarrer un site
 
-1. Installer le thème parent `mrz-theme` (zip de la dernière release) et un thème enfant copié de celui du starter (site Local `starter-mrz-theme`, source de l'enfant des nouveaux sites). Activer **l'enfant**, jamais le parent seul. L'enfant de MRZ-Dev sert au développement du parent, pas de modèle.
+1. Installer le thème parent `mrz-theme-exp` (zip de la dernière release) et un thème enfant copié de celui du starter (site Local `starter-mrz-theme`, source de l'enfant des nouveaux sites). Activer **l'enfant**, jamais le parent seul. L'enfant de MRZ-Dev sert au développement du parent, pas de modèle.
 2. **Apparence > Menus** : affecter les emplacements.
 
    | Emplacement | Rôle |
@@ -300,14 +300,14 @@ npm run build
 - Le JS (`assets/js/`, l'éditeur et les blocs compris) et `assets/css/woocommerce.css` ne passent par aucun build.
 - **Valider un balisage de blocs** : `npm run validate -- fichier.html` (`tools/validate-blocks.cjs`, avec les scripts de l'éditeur du WordPress du site : blocs invalides et blocs à l'ancien format ; outil de développement, exclu des releases).
 - **Compositions** : WordPress garde leur liste en cache jusqu'au changement de version du thème. Après l'ajout ou la modification d'une composition (parent ou enfant) : `wp eval 'wp_get_theme()->delete_pattern_cache(); wp_get_theme( get_template() )->delete_pattern_cache();'`.
-- **Traductions** : chaînes source en anglais, traduction française dans `languages/fr_FR.po` et `fr_FR.mo`. Après un ajout ou une modification de chaîne : régénérer le `.pot` (`wp i18n make-pot . languages/mrz-theme.pot --exclude=node_modules,lib,dist,src,tools`), compléter `fr_FR.po`, puis `wp i18n make-mo languages/fr_FR.po languages/` et `wp i18n make-json languages/fr_FR.po --no-purge` (traductions des scripts de l'éditeur et des blocs).
+- **Traductions** : chaînes source en anglais, traduction française dans `languages/fr_FR.po` et `fr_FR.mo`. Après un ajout ou une modification de chaîne : régénérer le `.pot` (`wp i18n make-pot . languages/mrz-theme-exp.pot --domain=mrz-theme-exp --exclude=node_modules,lib,dist,src,tools`), compléter `fr_FR.po`, puis `wp i18n make-mo languages/fr_FR.po languages/` et `wp i18n make-json languages/fr_FR.po --no-purge` (traductions des scripts de l'éditeur et des blocs).
 ### Publier une mise à jour
 
 Les sites se mettent à jour depuis les releases GitHub du dépôt, grâce à [Plugin Update Checker](https://github.com/YahnisElsts/plugin-update-checker) (`lib/`, branché dans `inc/updater.php`).
 
 1. **Version** : monter `Version:` dans `style.css` et `MRZ_THEME_VERSION` dans `functions.php`, toujours identiques. Un nom « casse » quand un nom utilisé par les enfants ou les pages change ou disparaît (fonction `mrz_theme_*`, classe `.mrz-`, variable, hook, bloc `mrz/`, style de bloc, composition) :
-   - en 0.x (aujourd'hui) : deuxième chiffre si un nom casse, troisième pour tout le reste, ajout ou correction ;
-   - à partir de 1.0 : premier chiffre si un nom casse, deuxième pour un ajout, troisième pour une correction.
+   - jusqu'à la 0.x : deuxième chiffre si un nom casse, troisième pour tout le reste, ajout ou correction ;
+   - à partir de 1.0 (aujourd'hui) : premier chiffre si un nom casse, deuxième pour un ajout, troisième pour une correction.
 2. **CHANGELOG.md** : déplacer « Non publié » sous le numéro de version, avec la date. Les notes de la release reprennent ce bloc.
 3. **Build** : `npm run build`. Commiter, pousser `main`.
 4. **Recette sur MRZ-Dev**, connecté en administrateur, en desktop et en mobile :
@@ -366,9 +366,9 @@ mrz-theme/
 
 ## État et feuille de route
 
-**Version publiée : 0.1.14 (07/12/2026).** Issue de MRZ Theme Experience 0.20.1 (historique Git conservé), passée à l'éditeur de blocs le 05/12/2026. Détail dans [CHANGELOG.md](CHANGELOG.md).
+**Version publiée : 1.0.0 (07/12/2026).** MRZ Theme (passé à l'éditeur de blocs le 05/12/2026) a repris le nom et le dépôt de MRZ Theme Experience, dont il garde l'historique Git. Détail dans [CHANGELOG.md](CHANGELOG.md).
 
-Le thème tourne sur MRZ-Dev, où vit le dépôt ; l'accueil (page 7) sert de recette. Le Monde de la Glace et Domaine des Manguiers sont sur MRZ Theme et passent en production depuis le 07/12/2026 : un nom qui casse demande désormais un chemin de migration pour ces sites. Kayamb sera refait. Beta-Bird et Beta-Sonny sont des sites de test. Les nouveaux sites partent du starter (`starter-mrz-theme`), qui fournit leur thème enfant.
+Le thème tourne sur MRZ-Dev, où vit le dépôt ; l'accueil (page 7) sert de recette. Le Monde de la Glace et Domaine des Manguiers passent en production depuis le 07/12/2026 : un nom qui casse demande désormais un chemin de migration pour ces sites. Kayamb sera refait. Les sites bêta, restés sur l'ancien constructeur ACF, sont abandonnés. Les nouveaux sites partent du starter (`starter-mrz-theme`), qui fournit leur thème enfant.
 
 En place : éditeur de blocs verrouillé par `theme.json` (palette du Customizer, dégradés, tailles et espacements du thème), blocs du cœur aux couleurs du thème, styles de bloc, animations et parallaxe, vidéo de fond conforme, trois blocs sur mesure, compositions et modèles de page, sections globales en blocs (footer, bandeau du haut, colonnes de mega menu), header, menus, transitions de page, lightbox, carrousel, blog, WooCommerce, Gravity Forms, Polylang, mises à jour par les releases GitHub.
 

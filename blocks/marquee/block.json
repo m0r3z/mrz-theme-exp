@@ -7,7 +7,7 @@
 	"icon": "leftright",
 	"description": "Texts or logos scrolling in a loop, with a pause button. Each paragraph or image is an item.",
 	"keywords": [ "marquee", "logos", "bandeau" ],
-	"textdomain": "mrz-theme",
+	"textdomain": "mrz-theme-exp",
 	"attributes": {
 		"speed": { "type": "string", "default": "normal" },
 		"direction": { "type": "string", "default": "left" },

@@ -18,17 +18,17 @@ defined( 'ABSPATH' ) || exit;
  */
 function mrz_theme_global_section_hooks() {
 	return array(
-		'mrz_topbar'                       => __( 'Top bar (above the header, hidden on scroll)', 'mrz-theme' ),
-		'mrz_before_header'                => __( 'Before the header', 'mrz-theme' ),
-		'mrz_after_header'                 => __( 'After the header', 'mrz-theme' ),
-		'mrz_before_content'               => __( 'Before the content', 'mrz-theme' ),
-		'mrz_after_content'                => __( 'After the content', 'mrz-theme' ),
-		'mrz_footer'                       => __( 'Footer (the site footer)', 'mrz-theme' ),
-		'mrz_before_footer'                => __( 'Before the footer', 'mrz-theme' ),
-		'mrz_after_footer'                 => __( 'After the footer', 'mrz-theme' ),
-		'mrz_mobile_menu_end'              => __( 'Mobile menu: below the links', 'mrz-theme' ),
-		'woocommerce_before_shop_loop'     => __( 'WooCommerce: before the product list', 'mrz-theme' ),
-		'woocommerce_after_single_product' => __( 'WooCommerce: after a product', 'mrz-theme' ),
+		'mrz_topbar'                       => __( 'Top bar (above the header, hidden on scroll)', 'mrz-theme-exp' ),
+		'mrz_before_header'                => __( 'Before the header', 'mrz-theme-exp' ),
+		'mrz_after_header'                 => __( 'After the header', 'mrz-theme-exp' ),
+		'mrz_before_content'               => __( 'Before the content', 'mrz-theme-exp' ),
+		'mrz_after_content'                => __( 'After the content', 'mrz-theme-exp' ),
+		'mrz_footer'                       => __( 'Footer (the site footer)', 'mrz-theme-exp' ),
+		'mrz_before_footer'                => __( 'Before the footer', 'mrz-theme-exp' ),
+		'mrz_after_footer'                 => __( 'After the footer', 'mrz-theme-exp' ),
+		'mrz_mobile_menu_end'              => __( 'Mobile menu: below the links', 'mrz-theme-exp' ),
+		'woocommerce_before_shop_loop'     => __( 'WooCommerce: before the product list', 'mrz-theme-exp' ),
+		'woocommerce_after_single_product' => __( 'WooCommerce: after a product', 'mrz-theme-exp' ),
 	);
 }
 
@@ -40,11 +40,11 @@ function mrz_theme_register_global_sections() {
 		'mrz_section',
 		array(
 			'labels'              => array(
-				'name'          => __( 'Global sections', 'mrz-theme' ),
-				'singular_name' => __( 'Global section', 'mrz-theme' ),
-				'add_new_item'  => __( 'Add a global section', 'mrz-theme' ),
-				'edit_item'     => __( 'Edit the global section', 'mrz-theme' ),
-				'all_items'     => __( 'Global sections', 'mrz-theme' ),
+				'name'          => __( 'Global sections', 'mrz-theme-exp' ),
+				'singular_name' => __( 'Global section', 'mrz-theme-exp' ),
+				'add_new_item'  => __( 'Add a global section', 'mrz-theme-exp' ),
+				'edit_item'     => __( 'Edit the global section', 'mrz-theme-exp' ),
+				'all_items'     => __( 'Global sections', 'mrz-theme-exp' ),
 			),
 			'public'              => false,
 			'show_ui'             => true,
@@ -240,7 +240,7 @@ function mrz_theme_section_condition_post_types() {
  * Meta box « Emplacement et conditions » (meta natives, sans ACF).
  */
 function mrz_theme_add_section_box() {
-	add_meta_box( 'mrz-theme-section', __( 'Location and conditions', 'mrz-theme' ), 'mrz_theme_render_section_box', 'mrz_section', 'side', 'high' );
+	add_meta_box( 'mrz-theme-section', __( 'Location and conditions', 'mrz-theme-exp' ), 'mrz_theme_render_section_box', 'mrz_section', 'side', 'high' );
 }
 add_action( 'add_meta_boxes', 'mrz_theme_add_section_box' );
 
@@ -258,33 +258,33 @@ function mrz_theme_render_section_box( $post ) {
 	$post_types = array_filter( (array) get_post_meta( $post->ID, 'mrz_section_post_types', true ) );
 	$posts      = array_map( 'absint', array_filter( (array) get_post_meta( $post->ID, 'mrz_section_posts', true ) ) );
 
-	echo '<p><label for="mrz-section-hook"><strong>' . esc_html__( 'Location', 'mrz-theme' ) . '</strong></label><br>';
+	echo '<p><label for="mrz-section-hook"><strong>' . esc_html__( 'Location', 'mrz-theme-exp' ) . '</strong></label><br>';
 	echo '<select id="mrz-section-hook" name="mrz_section_hook" class="widefat">';
-	foreach ( array( '' => __( 'No location (mega menu or called by code)', 'mrz-theme' ) ) + mrz_theme_global_section_hooks() as $value => $label ) {
+	foreach ( array( '' => __( 'No location (mega menu or called by code)', 'mrz-theme-exp' ) ) + mrz_theme_global_section_hooks() as $value => $label ) {
 		printf( '<option value="%1$s"%2$s>%3$s</option>', esc_attr( $value ), selected( $hook, $value, false ), esc_html( $label ) );
 	}
 	echo '</select></p>';
 
 	printf(
 		'<p><label for="mrz-section-priority"><strong>%1$s</strong></label><br><input id="mrz-section-priority" type="number" name="mrz_section_priority" min="0" max="100" value="%2$s" class="small-text"><br><span class="description">%3$s</span></p>',
-		esc_html__( 'Priority', 'mrz-theme' ),
+		esc_html__( 'Priority', 'mrz-theme-exp' ),
 		esc_attr( '' === $priority ? '10' : (string) (int) $priority ),
-		esc_html__( 'Lower = shown before the other sections of the same location.', 'mrz-theme' )
+		esc_html__( 'Lower = shown before the other sections of the same location.', 'mrz-theme-exp' )
 	);
 
-	echo '<p><label for="mrz-section-display"><strong>' . esc_html__( 'Where to show it', 'mrz-theme' ) . '</strong></label><br>';
+	echo '<p><label for="mrz-section-display"><strong>' . esc_html__( 'Where to show it', 'mrz-theme-exp' ) . '</strong></label><br>';
 	echo '<select id="mrz-section-display" name="mrz_section_display" class="widefat">';
 	$choices = array(
-		'all'     => __( 'On the whole site', 'mrz-theme' ),
-		'include' => __( 'Only on…', 'mrz-theme' ),
-		'exclude' => __( 'Everywhere except…', 'mrz-theme' ),
+		'all'     => __( 'On the whole site', 'mrz-theme-exp' ),
+		'include' => __( 'Only on…', 'mrz-theme-exp' ),
+		'exclude' => __( 'Everywhere except…', 'mrz-theme-exp' ),
 	);
 	foreach ( $choices as $value => $label ) {
 		printf( '<option value="%1$s"%2$s>%3$s</option>', esc_attr( $value ), selected( $display ? $display : 'all', $value, false ), esc_html( $label ) );
 	}
 	echo '</select></p>';
 
-	echo '<fieldset><legend><strong>' . esc_html__( 'Content types', 'mrz-theme' ) . '</strong></legend>';
+	echo '<fieldset><legend><strong>' . esc_html__( 'Content types', 'mrz-theme-exp' ) . '</strong></legend>';
 	foreach ( mrz_theme_section_condition_post_types() as $post_type ) {
 		$object = get_post_type_object( $post_type );
 		printf(
@@ -294,13 +294,13 @@ function mrz_theme_render_section_box( $post ) {
 			esc_html( $object ? $object->labels->name : $post_type )
 		);
 	}
-	echo '<span class="description">' . esc_html__( 'Content of this type and its list pages (blog, categories, shop…).', 'mrz-theme' ) . '</span></fieldset>';
+	echo '<span class="description">' . esc_html__( 'Content of this type and its list pages (blog, categories, shop…).', 'mrz-theme-exp' ) . '</span></fieldset>';
 
 	printf(
 		'<p><label for="mrz-section-posts"><strong>%1$s</strong></label><br><input id="mrz-section-posts" type="text" name="mrz_section_posts" value="%2$s" class="widefat"><br><span class="description">%3$s</span></p>',
-		esc_html__( 'Specific content (IDs)', 'mrz-theme' ),
+		esc_html__( 'Specific content (IDs)', 'mrz-theme-exp' ),
 		esc_attr( implode( ', ', $posts ) ),
-		esc_html__( 'IDs separated by commas: a page, the blog page, the shop page…', 'mrz-theme' )
+		esc_html__( 'IDs separated by commas: a page, the blog page, the shop page…', 'mrz-theme-exp' )
 	);
 }
 
@@ -344,7 +344,7 @@ function mrz_theme_section_columns( $columns ) {
 	$date = $columns['date'] ?? null;
 	unset( $columns['date'] );
 
-	$columns['mrz_location'] = __( 'Where it shows', 'mrz-theme' );
+	$columns['mrz_location'] = __( 'Where it shows', 'mrz-theme-exp' );
 	if ( $date ) {
 		$columns['date'] = $date;
 	}
@@ -381,18 +381,18 @@ function mrz_theme_section_column_content( $column, $post_id ) {
 
 		if ( 'include' === $display && $targets ) {
 			/* translators: %s: list of content types or pages. */
-			$scope = sprintf( __( 'only on %s', 'mrz-theme' ), implode( ', ', $targets ) );
+			$scope = sprintf( __( 'only on %s', 'mrz-theme-exp' ), implode( ', ', $targets ) );
 		} elseif ( 'exclude' === $display && $targets ) {
 			/* translators: %s: list of content types or pages. */
-			$scope = sprintf( __( 'everywhere except %s', 'mrz-theme' ), implode( ', ', $targets ) );
+			$scope = sprintf( __( 'everywhere except %s', 'mrz-theme-exp' ), implode( ', ', $targets ) );
 		} else {
-			$scope = __( 'whole site', 'mrz-theme' );
+			$scope = __( 'whole site', 'mrz-theme-exp' );
 		}
 
 		/* translators: 1: location, 2: where it shows, 3: priority. */
-		echo esc_html( sprintf( __( '%1$s, %2$s (priority %3$d)', 'mrz-theme' ), $hooks[ $hook ], $scope, $priority ? $priority : 10 ) );
+		echo esc_html( sprintf( __( '%1$s, %2$s (priority %3$d)', 'mrz-theme-exp' ), $hooks[ $hook ], $scope, $priority ? $priority : 10 ) );
 	} else {
-		esc_html_e( 'No location (mega menu or called by code)', 'mrz-theme' );
+		esc_html_e( 'No location (mega menu or called by code)', 'mrz-theme-exp' );
 	}
 }
 add_action( 'manage_mrz_section_posts_custom_column', 'mrz_theme_section_column_content', 10, 2 );

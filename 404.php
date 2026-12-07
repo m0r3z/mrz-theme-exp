@@ -16,10 +16,10 @@ if ( $mrz_page_id && 'publish' === get_post_status( $mrz_page_id ) ) {
 } else {
 	?>
 	<div class="mrz-container py-24 text-center">
-		<h1 class="mrz-page-title"><?php esc_html_e( 'Page not found', 'mrz-theme' ); ?></h1>
-		<p class="mt-4 text-muted"><?php esc_html_e( 'The page you are looking for does not exist or has moved.', 'mrz-theme' ); ?></p>
+		<h1 class="mrz-page-title"><?php esc_html_e( 'Page not found', 'mrz-theme-exp' ); ?></h1>
+		<p class="mt-4 text-muted"><?php esc_html_e( 'The page you are looking for does not exist or has moved.', 'mrz-theme-exp' ); ?></p>
 		<div class="mx-auto mt-8 max-w-md"><?php get_search_form(); ?></div>
-		<p class="mt-8"><a class="mrz-btn mrz-btn--primary" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to home', 'mrz-theme' ); ?></a></p>
+		<p class="mt-8"><a class="mrz-btn mrz-btn--primary" href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php esc_html_e( 'Back to home', 'mrz-theme-exp' ); ?></a></p>
 	</div>
 	<?php
 }

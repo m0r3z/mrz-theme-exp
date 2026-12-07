@@ -11,7 +11,7 @@ defined( 'ABSPATH' ) || exit;
  * Déclare les fonctionnalités du thème.
  */
 function mrz_theme_setup() {
-	load_theme_textdomain( 'mrz-theme', MRZ_THEME_DIR . '/languages' );
+	load_theme_textdomain( 'mrz-theme-exp', MRZ_THEME_DIR . '/languages' );
 
 	add_theme_support( 'title-tag' );
 	add_theme_support( 'automatic-feed-links' );
@@ -52,9 +52,9 @@ function mrz_theme_setup() {
 
 	register_nav_menus(
 		array(
-			'primary'   => __( 'Primary menu', 'mrz-theme' ),
-			'secondary' => __( 'Secondary menu (header, right)', 'mrz-theme' ),
-			'mobile'    => __( 'Mobile menu (falls back to primary)', 'mrz-theme' ),
+			'primary'   => __( 'Primary menu', 'mrz-theme-exp' ),
+			'secondary' => __( 'Secondary menu (header, right)', 'mrz-theme-exp' ),
+			'mobile'    => __( 'Mobile menu (falls back to primary)', 'mrz-theme-exp' ),
 		)
 	);
 }

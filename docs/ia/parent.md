@@ -22,7 +22,7 @@ Fiche de référence pour l'IA, lue avant de modifier le thème parent. Seulemen
 - JS vanilla, sans jQuery, dans `assets/js/`, sans build. L'éditeur aussi (`assets/js/editor.js`, `index.js` des blocs) : objets globaux `wp.*`, sans JSX.
 - Icônes SVG dans `assets/icons/`, affichées par `mrz_theme_icon( 'nom' )` (`fill="currentColor"`). L'enfant remplace une icône par un fichier du même nom dans son `assets/icons/`.
 - Tailles d'images : le thème n'en ajoute aucune, il déclare seulement celles de WooCommerce (`inc/setup.php`). Les templates appellent `medium`, `medium_large`, `large` et `full`. Le tri des tailles générées relève du mu-plugin d'agence `aa-images`.
-- **Traductions** : textdomain `mrz-theme`, chaînes source en anglais. Toute chaîne ajoutée ou modifiée : `.pot`, `fr_FR.po`, `.mo` et JSON des scripts (commandes : README).
+- **Traductions** : textdomain `mrz-theme-exp`, chaînes source en anglais. Toute chaîne ajoutée ou modifiée : `.pot`, `fr_FR.po`, `.mo` et JSON des scripts (commandes : README).
 - **Version** : montée seulement au moment de publier, selon la règle du README (« Publier une mise à jour »).
 
 ## À chaque changement du parent

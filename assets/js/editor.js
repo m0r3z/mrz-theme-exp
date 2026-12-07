@@ -44,15 +44,15 @@
 			if ( hasMotion ) {
 				controls.push( el( SelectControl, {
 					key: 'motion',
-					label: __( 'Scroll animation', 'mrz-theme' ),
-					help: __( 'Never on the first section of the page.', 'mrz-theme' ),
+					label: __( 'Scroll animation', 'mrz-theme-exp' ),
+					help: __( 'Never on the first section of the page.', 'mrz-theme-exp' ),
 					value: attributes.mrzMotion || '',
 					options: [
-						{ value: '', label: __( 'None', 'mrz-theme' ) },
-						{ value: 'fade-up', label: __( 'Fade up', 'mrz-theme' ) },
-						{ value: 'fade', label: __( 'Fade', 'mrz-theme' ) },
-						{ value: 'zoom', label: __( 'Zoom', 'mrz-theme' ) },
-						{ value: 'cascade', label: __( 'Cascade (one item after another)', 'mrz-theme' ) },
+						{ value: '', label: __( 'None', 'mrz-theme-exp' ) },
+						{ value: 'fade-up', label: __( 'Fade up', 'mrz-theme-exp' ) },
+						{ value: 'fade', label: __( 'Fade', 'mrz-theme-exp' ) },
+						{ value: 'zoom', label: __( 'Zoom', 'mrz-theme-exp' ) },
+						{ value: 'cascade', label: __( 'Cascade (one item after another)', 'mrz-theme-exp' ) },
 					],
 					onChange: function ( value ) {
 						props.setAttributes( { mrzMotion: value } );
@@ -63,13 +63,13 @@
 			if ( isCover ) {
 				controls.push( el( SelectControl, {
 					key: 'parallax',
-					label: __( 'Parallax', 'mrz-theme' ),
-					help: __( 'Background image only. Not with the fixed background option.', 'mrz-theme' ),
+					label: __( 'Parallax', 'mrz-theme-exp' ),
+					help: __( 'Background image only. Not with the fixed background option.', 'mrz-theme-exp' ),
 					value: attributes.mrzParallax || '',
 					options: [
-						{ value: '', label: __( 'None', 'mrz-theme' ) },
-						{ value: 'light', label: __( 'Light', 'mrz-theme' ) },
-						{ value: 'medium', label: __( 'Medium', 'mrz-theme' ) },
+						{ value: '', label: __( 'None', 'mrz-theme-exp' ) },
+						{ value: 'light', label: __( 'Light', 'mrz-theme-exp' ) },
+						{ value: 'medium', label: __( 'Medium', 'mrz-theme-exp' ) },
 					],
 					onChange: function ( value ) {
 						props.setAttributes( { mrzParallax: value } );
@@ -78,8 +78,8 @@
 				if ( 'video' === attributes.backgroundType ) {
 					controls.push( el( ToggleControl, {
 						key: 'video-mobile',
-						label: __( 'Play the video on mobile', 'mrz-theme' ),
-						help: __( 'Off: the poster image stays alone on mobile. Set a poster image in the cover settings.', 'mrz-theme' ),
+						label: __( 'Play the video on mobile', 'mrz-theme-exp' ),
+						help: __( 'Off: the poster image stays alone on mobile. Set a poster image in the cover settings.', 'mrz-theme-exp' ),
 						checked: !! attributes.mrzVideoMobile,
 						onChange: function ( value ) {
 							props.setAttributes( { mrzVideoMobile: value } );

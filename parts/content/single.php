@@ -55,8 +55,8 @@ $mrz_theme_banner = mrz_theme_is_post_banner();
 				the_post_navigation(
 					array(
 						'class'     => 'mrz-post-nav',
-						'prev_text' => '<span class="text-sm text-muted">' . esc_html__( 'Previous', 'mrz-theme' ) . '</span><br>%title',
-						'next_text' => '<span class="text-sm text-muted">' . esc_html__( 'Next', 'mrz-theme' ) . '</span><br>%title',
+						'prev_text' => '<span class="text-sm text-muted">' . esc_html__( 'Previous', 'mrz-theme-exp' ) . '</span><br>%title',
+						'next_text' => '<span class="text-sm text-muted">' . esc_html__( 'Next', 'mrz-theme-exp' ) . '</span><br>%title',
 					)
 				);
 			}

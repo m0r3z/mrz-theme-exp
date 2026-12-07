@@ -25,20 +25,20 @@
 					null,
 					el(
 						PanelBody,
-						{ title: __( 'Settings', 'mrz-theme' ) },
+						{ title: __( 'Settings', 'mrz-theme-exp' ) },
 						el( ToggleControl, {
-							label: __( 'Stick under the header', 'mrz-theme' ),
+							label: __( 'Stick under the header', 'mrz-theme-exp' ),
 							checked: !! attributes.sticky,
 							onChange: function ( value ) {
 								props.setAttributes( { sticky: value } );
 							},
 						} ),
 						el( SelectControl, {
-							label: __( 'Links position', 'mrz-theme' ),
+							label: __( 'Links position', 'mrz-theme-exp' ),
 							value: attributes.position,
 							options: [
-								{ value: 'center', label: __( 'Center', 'mrz-theme' ) },
-								{ value: 'left', label: __( 'Left', 'mrz-theme' ) },
+								{ value: 'center', label: __( 'Center', 'mrz-theme-exp' ) },
+								{ value: 'left', label: __( 'Left', 'mrz-theme-exp' ) },
 							],
 							onChange: function ( value ) {
 								props.setAttributes( { position: value } );
@@ -46,7 +46,7 @@
 						} )
 					)
 				),
-				el( 'p', { className: 'mrz-editor-note' }, __( 'Anchor menu: one link per section with an HTML anchor (Advanced settings). Only renamed sections are listed (List View, Rename), with their name; if none is renamed, every anchored section with its first heading. The preview shows the saved page.', 'mrz-theme' ) ),
+				el( 'p', { className: 'mrz-editor-note' }, __( 'Anchor menu: one link per section with an HTML anchor (Advanced settings). Only renamed sections are listed (List View, Rename), with their name; if none is renamed, every anchored section with its first heading. The preview shows the saved page.', 'mrz-theme-exp' ) ),
 				el( ServerSideRender, { block: 'mrz/anchors', attributes: attributes, urlQueryArgs: { post_id: wp.data.select( 'core/editor' ) ? wp.data.select( 'core/editor' ).getCurrentPostId() : 0 } } )
 			);
 		},

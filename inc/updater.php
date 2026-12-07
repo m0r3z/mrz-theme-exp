@@ -26,9 +26,9 @@ function mrz_theme_updater() {
 	require_once MRZ_THEME_DIR . '/lib/plugin-update-checker/plugin-update-checker.php';
 
 	$update_checker = PucFactory::buildUpdateChecker(
-		'https://github.com/m0r3z/mrz-theme/',
+		'https://github.com/m0r3z/mrz-theme-exp/',
 		MRZ_THEME_DIR . '/functions.php',
-		'mrz-theme'
+		'mrz-theme-exp'
 	);
 
 	// Branche « main » : PUC lit d'abord la dernière release, puis le tag le plus haut.

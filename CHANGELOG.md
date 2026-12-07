@@ -1,7 +1,13 @@
 # Changelog
 
-## Non publié
+## 1.0.0 (07/12/2026)
 
+MRZ Theme reprend le nom et le dépôt de MRZ Theme Experience : un seul thème, construit sur l'éditeur de blocs. Il prend la suite de la 0.20.1 de MRZ Theme Experience et de la 0.1.14 de MRZ Theme.
+
+- Nom « MRZ Theme Experience », dossier et slug `mrz-theme-exp`, mises à jour depuis `m0r3z/mrz-theme-exp`, text domain `mrz-theme-exp` (traductions régénérées).
+- Inchangés : blocs `mrz/`, styles de bloc, compositions `mrz-theme/` et leur catégorie `mrz-theme`, fonctions `mrz_theme_*`, classes `.mrz-`, hooks, variables, réglages du Customizer.
+- Migration d'un site sur MRZ Theme (`mrz-theme`) : installer `mrz-theme-exp`, passer l'en-tête de l'enfant à `Template: mrz-theme-exp` et l'option `template` à `mrz-theme-exp`, vérifier le site, puis supprimer `mrz-theme`. Les réglages, menus et contenus restent attachés à l'enfant.
+- Un site encore sur l'ancien constructeur ACF de MRZ Theme Experience (0.20.1 et avant) affiche des pages vides avec cette version : le reconstruire en blocs avant de mettre à jour.
 - Consignes pour l'IA : types de contenu, taxonomies et champs ACF restent en JSON dans l'enfant ; leur synchronisation en base devient facultative, pour les voir dans les listes d'ACF, faite comme le bouton « Synchroniser » pour éviter les doublons.
 
 ## 0.1.14 (07/12/2026)

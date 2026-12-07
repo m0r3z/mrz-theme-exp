@@ -28,8 +28,8 @@ function mrz_theme_register_video_script() {
 		'mrz-video',
 		'window.mrzVideo = ' . wp_json_encode(
 			array(
-				'pause' => __( 'Pause the background video', 'mrz-theme' ),
-				'play'  => __( 'Play the background video', 'mrz-theme' ),
+				'pause' => __( 'Pause the background video', 'mrz-theme-exp' ),
+				'play'  => __( 'Play the background video', 'mrz-theme-exp' ),
 			)
 		) . ';',
 		'before'

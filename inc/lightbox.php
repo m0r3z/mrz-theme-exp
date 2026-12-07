@@ -28,15 +28,15 @@ function mrz_theme_register_lightbox_script() {
 		'mrz-lightbox',
 		'window.mrzLightbox = ' . wp_json_encode(
 			array(
-				'label'    => __( 'Image viewer', 'mrz-theme' ),
-				'close'    => __( 'Close', 'mrz-theme' ),
-				'previous' => __( 'Previous', 'mrz-theme' ),
-				'next'     => __( 'Next', 'mrz-theme' ),
-				'zoomIn'   => __( 'Show actual size', 'mrz-theme' ),
-				'zoomOut'  => __( 'Fit to screen', 'mrz-theme' ),
-				'video'    => __( 'Video', 'mrz-theme' ),
+				'label'    => __( 'Image viewer', 'mrz-theme-exp' ),
+				'close'    => __( 'Close', 'mrz-theme-exp' ),
+				'previous' => __( 'Previous', 'mrz-theme-exp' ),
+				'next'     => __( 'Next', 'mrz-theme-exp' ),
+				'zoomIn'   => __( 'Show actual size', 'mrz-theme-exp' ),
+				'zoomOut'  => __( 'Fit to screen', 'mrz-theme-exp' ),
+				'video'    => __( 'Video', 'mrz-theme-exp' ),
 				/* translators: 1: position, 2: number of items. */
-				'counter'  => __( '%1$s / %2$s', 'mrz-theme' ),
+				'counter'  => __( '%1$s / %2$s', 'mrz-theme-exp' ),
 			)
 		) . ';',
 		'before'

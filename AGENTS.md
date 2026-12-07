@@ -1,6 +1,6 @@
-# MRZ Theme : règles pour l'IA
+# MRZ Theme Experience : règles pour l'IA
 
-Thème WordPress classique de l'Agence Double A, construit sur l'éditeur de blocs (Gutenberg). Il vient d'un constructeur ACF (MRZ Theme Experience) : la construction part désormais du natif. Le guide d'utilisation est dans `README.md`.
+Thème WordPress classique de l'Agence Double A (dossier `mrz-theme-exp`), construit sur l'éditeur de blocs (Gutenberg). Jusqu'à la 0.20, il reposait sur un constructeur ACF : la construction part désormais du natif. Le guide d'utilisation est dans `README.md`.
 
 ## Principes
 - **Pages en blocs** : tout le contenu est dans `post_content` (pages, page des articles, Boutique, page 404, sections globales).

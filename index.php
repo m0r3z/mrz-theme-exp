@@ -41,8 +41,8 @@ if ( $mrz_theme_sections_page ) {
 		the_posts_pagination(
 			array(
 				'class'     => 'mrz-pagination',
-				'prev_text' => __( 'Previous', 'mrz-theme' ),
-				'next_text' => __( 'Next', 'mrz-theme' ),
+				'prev_text' => __( 'Previous', 'mrz-theme-exp' ),
+				'next_text' => __( 'Next', 'mrz-theme-exp' ),
 			)
 		);
 		?>

@@ -17,7 +17,7 @@ function mrz_theme_blog_customize_register( $wp_customize ) {
 	$wp_customize->add_section(
 		'mrz_blog',
 		array(
-			'title' => __( 'Blog', 'mrz-theme' ),
+			'title' => __( 'Blog', 'mrz-theme-exp' ),
 			'panel' => 'mrz_theme',
 		)
 	);
@@ -26,13 +26,13 @@ function mrz_theme_blog_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'mrz_blog_single_layout',
 		array(
-			'label'       => __( 'Single post layout', 'mrz-theme' ),
-			'description' => __( 'Banner: the featured image fills the top of the post, with the title on it, and the header is transparent over it. A post without a featured image keeps the classic layout.', 'mrz-theme' ),
+			'label'       => __( 'Single post layout', 'mrz-theme-exp' ),
+			'description' => __( 'Banner: the featured image fills the top of the post, with the title on it, and the header is transparent over it. A post without a featured image keeps the classic layout.', 'mrz-theme-exp' ),
 			'section'     => 'mrz_blog',
 			'type'        => 'radio',
 			'choices'     => array(
-				'classic' => __( 'Classic: title, then featured image', 'mrz-theme' ),
-				'banner'  => __( 'Banner: title on the featured image', 'mrz-theme' ),
+				'classic' => __( 'Classic: title, then featured image', 'mrz-theme-exp' ),
+				'banner'  => __( 'Banner: title on the featured image', 'mrz-theme-exp' ),
 			),
 		)
 	);
@@ -41,8 +41,8 @@ function mrz_theme_blog_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'mrz_blog_columns',
 		array(
-			'label'       => __( 'Posts per row', 'mrz-theme' ),
-			'description' => __( 'Blog page, categories, archives and search, on a computer. One per row on mobile.', 'mrz-theme' ),
+			'label'       => __( 'Posts per row', 'mrz-theme-exp' ),
+			'description' => __( 'Blog page, categories, archives and search, on a computer. One per row on mobile.', 'mrz-theme-exp' ),
 			'section'     => 'mrz_blog',
 			'type'        => 'radio',
 			'choices'     => array(
@@ -56,7 +56,7 @@ function mrz_theme_blog_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'mrz_blog_excerpt',
 		array(
-			'label'   => __( 'Show the excerpt in the lists', 'mrz-theme' ),
+			'label'   => __( 'Show the excerpt in the lists', 'mrz-theme-exp' ),
 			'section' => 'mrz_blog',
 			'type'    => 'checkbox',
 		)
@@ -66,8 +66,8 @@ function mrz_theme_blog_customize_register( $wp_customize ) {
 	$wp_customize->add_control(
 		'mrz_blog_post_nav',
 		array(
-			'label'       => __( 'Show the previous and next posts', 'mrz-theme' ),
-			'description' => __( 'Links at the bottom of a single post, before the comments.', 'mrz-theme' ),
+			'label'       => __( 'Show the previous and next posts', 'mrz-theme-exp' ),
+			'description' => __( 'Links at the bottom of a single post, before the comments.', 'mrz-theme-exp' ),
 			'section'     => 'mrz_blog',
 			'type'        => 'checkbox',
 		)
@@ -140,12 +140,12 @@ function mrz_theme_blog_categories() {
 	$current   = is_category() ? get_queried_object_id() : 0;
 	$posts_url = get_option( 'page_for_posts' ) ? get_permalink( (int) get_option( 'page_for_posts' ) ) : home_url( '/' );
 
-	echo '<nav class="mrz-blog-categories" aria-label="' . esc_attr__( 'Categories', 'mrz-theme' ) . '"><ul>';
+	echo '<nav class="mrz-blog-categories" aria-label="' . esc_attr__( 'Categories', 'mrz-theme-exp' ) . '"><ul>';
 	printf(
 		'<li><a href="%1$s"%2$s>%3$s</a></li>',
 		esc_url( $posts_url ),
 		$current ? '' : ' aria-current="page"',
-		esc_html__( 'All', 'mrz-theme' )
+		esc_html__( 'All', 'mrz-theme-exp' )
 	);
 	foreach ( $categories as $category ) {
 		printf(

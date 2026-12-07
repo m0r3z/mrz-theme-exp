@@ -18,8 +18,8 @@ function mrz_theme_register_module_scripts() {
 			'assets/js/marquee.js',
 			'mrzMarquee',
 			array(
-				'pause' => __( 'Pause the scrolling band', 'mrz-theme' ),
-				'play'  => __( 'Play the scrolling band', 'mrz-theme' ),
+				'pause' => __( 'Pause the scrolling band', 'mrz-theme-exp' ),
+				'play'  => __( 'Play the scrolling band', 'mrz-theme-exp' ),
 			),
 		),
 		'mrz-counter' => array( 'assets/js/counter.js', '', array() ),

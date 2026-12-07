@@ -68,7 +68,7 @@ function mrz_theme_enqueue_assets() {
 		'window.mrzTheme = ' . wp_json_encode(
 			array(
 				'i18n'           => array(
-					'submenu' => __( 'Open submenu', 'mrz-theme' ),
+					'submenu' => __( 'Open submenu', 'mrz-theme-exp' ),
 				),
 				'pageTransition' => (bool) mrz_theme_option( 'transition_enabled' ),
 			)

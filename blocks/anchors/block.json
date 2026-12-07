@@ -7,7 +7,7 @@
 	"icon": "menu-alt",
 	"description": "Links to the sections of the page that have an HTML anchor. Only renamed blocks (List View, Rename) are listed, with their name; if none is renamed, every anchored section with its first heading.",
 	"keywords": [ "anchor", "menu", "ancre" ],
-	"textdomain": "mrz-theme",
+	"textdomain": "mrz-theme-exp",
 	"attributes": {
 		"sticky": { "type": "boolean", "default": true },
 		"position": { "type": "string", "default": "center" },

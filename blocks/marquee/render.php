@@ -82,7 +82,7 @@ $mrz_list = static function ( $hidden ) use ( $mrz_items, $mrz_repeat, $mrz_sepa
 		$mrz_list( true );
 		?>
 	</div>
-	<button type="button" class="mrz-marquee__pause" data-mrz-marquee-pause aria-label="<?php esc_attr_e( 'Pause the scrolling band', 'mrz-theme' ); ?>">
+	<button type="button" class="mrz-marquee__pause" data-mrz-marquee-pause aria-label="<?php esc_attr_e( 'Pause the scrolling band', 'mrz-theme-exp' ); ?>">
 		<svg class="mrz-marquee__icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
 		<svg class="mrz-marquee__icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
 	</button>

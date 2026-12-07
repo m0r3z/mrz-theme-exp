@@ -43,10 +43,10 @@ function mrz_theme_editor_palette_hex() {
 function mrz_theme_editor_gradients() {
 	$hex   = mrz_theme_editor_palette_hex();
 	$pairs = array(
-		array( 'primary', 'dark', '135deg', __( 'Primary to Dark (diagonal)', 'mrz-theme' ) ),
-		array( 'primary', 'secondary', '135deg', __( 'Primary to Secondary (diagonal)', 'mrz-theme' ) ),
-		array( 'background', 'light', 'to bottom', __( 'Background to Light', 'mrz-theme' ) ),
-		array( 'dark', 'secondary', 'to bottom', __( 'Dark to Secondary', 'mrz-theme' ) ),
+		array( 'primary', 'dark', '135deg', __( 'Primary to Dark (diagonal)', 'mrz-theme-exp' ) ),
+		array( 'primary', 'secondary', '135deg', __( 'Primary to Secondary (diagonal)', 'mrz-theme-exp' ) ),
+		array( 'background', 'light', 'to bottom', __( 'Background to Light', 'mrz-theme-exp' ) ),
+		array( 'dark', 'secondary', 'to bottom', __( 'Dark to Secondary', 'mrz-theme-exp' ) ),
 	);
 
 	$gradients = array();

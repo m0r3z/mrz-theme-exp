@@ -33,17 +33,17 @@
 					null,
 					el(
 						PanelBody,
-						{ title: __( 'Settings', 'mrz-theme' ) },
+						{ title: __( 'Settings', 'mrz-theme-exp' ) },
 						el( TextControl, {
-							label: __( 'Carousel name (screen readers)', 'mrz-theme' ),
-							help: __( 'Usually the heading of the section.', 'mrz-theme' ),
+							label: __( 'Carousel name (screen readers)', 'mrz-theme-exp' ),
+							help: __( 'Usually the heading of the section.', 'mrz-theme-exp' ),
 							value: attributes.label,
 							onChange: function ( value ) {
 								props.setAttributes( { label: value } );
 							},
 						} ),
 						el( RangeControl, {
-							label: __( 'Slides per view (large screen)', 'mrz-theme' ),
+							label: __( 'Slides per view (large screen)', 'mrz-theme-exp' ),
 							value: attributes.perView,
 							min: 1,
 							max: 6,
@@ -53,7 +53,7 @@
 							},
 						} ),
 						el( RangeControl, {
-							label: __( 'Autoplay (seconds, 0 = off)', 'mrz-theme' ),
+							label: __( 'Autoplay (seconds, 0 = off)', 'mrz-theme-exp' ),
 							value: attributes.autoplay,
 							min: 0,
 							max: 15,
@@ -62,7 +62,7 @@
 							},
 						} ),
 						el( ToggleControl, {
-							label: __( 'Dots', 'mrz-theme' ),
+							label: __( 'Dots', 'mrz-theme-exp' ),
 							checked: !! attributes.dots,
 							onChange: function ( value ) {
 								props.setAttributes( { dots: value } );

@@ -16,7 +16,7 @@ defined( 'ABSPATH' ) || exit;
 </head>
 <body <?php body_class(); ?>>
 <?php wp_body_open(); ?>
-<a class="skip-link screen-reader-text" href="#content"><?php esc_html_e( 'Skip to content', 'mrz-theme' ); ?></a>
+<a class="skip-link screen-reader-text" href="#content"><?php esc_html_e( 'Skip to content', 'mrz-theme-exp' ); ?></a>
 <?php
 mrz_theme_topbar();
 do_action( 'mrz_before_header' );

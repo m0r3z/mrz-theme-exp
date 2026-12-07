@@ -52,20 +52,20 @@ add_filter( 'block_categories_all', 'mrz_theme_block_category' );
  */
 function mrz_theme_block_styles() {
 	return array(
-		'core/button'    => array( array( 'mrz-link', __( 'Arrow link', 'mrz-theme' ) ) ),
-		'core/paragraph' => array( array( 'mrz-eyebrow', __( 'Eyebrow', 'mrz-theme' ) ) ),
+		'core/button'    => array( array( 'mrz-link', __( 'Arrow link', 'mrz-theme-exp' ) ) ),
+		'core/paragraph' => array( array( 'mrz-eyebrow', __( 'Eyebrow', 'mrz-theme-exp' ) ) ),
 		'core/heading'   => array(
-			array( 'mrz-figure', __( 'Key figure', 'mrz-theme' ) ),
-			array( 'mrz-figure-count', __( 'Key figure (count up)', 'mrz-theme' ) ),
+			array( 'mrz-figure', __( 'Key figure', 'mrz-theme-exp' ) ),
+			array( 'mrz-figure-count', __( 'Key figure (count up)', 'mrz-theme-exp' ) ),
 		),
 		'core/group'     => array(
-			array( 'mrz-card', __( 'Card', 'mrz-theme' ) ),
-			array( 'mrz-accordion', __( 'Accordion (one open at a time)', 'mrz-theme' ) ),
+			array( 'mrz-card', __( 'Card', 'mrz-theme-exp' ) ),
+			array( 'mrz-accordion', __( 'Accordion (one open at a time)', 'mrz-theme-exp' ) ),
 		),
-		'core/image'     => array( array( 'mrz-icon', __( 'Icon (text color)', 'mrz-theme' ) ) ),
-		'core/gallery'   => array( array( 'mrz-masonry', __( 'Masonry', 'mrz-theme' ) ) ),
-		'core/list'      => array( array( 'mrz-links', __( 'Link list', 'mrz-theme' ) ) ),
-		'core/columns'   => array( array( 'mrz-split-sticky', __( 'Sticky first column', 'mrz-theme' ) ) ),
+		'core/image'     => array( array( 'mrz-icon', __( 'Icon (text color)', 'mrz-theme-exp' ) ) ),
+		'core/gallery'   => array( array( 'mrz-masonry', __( 'Masonry', 'mrz-theme-exp' ) ) ),
+		'core/list'      => array( array( 'mrz-links', __( 'Link list', 'mrz-theme-exp' ) ) ),
+		'core/columns'   => array( array( 'mrz-split-sticky', __( 'Sticky first column', 'mrz-theme-exp' ) ) ),
 	);
 }
 
@@ -138,7 +138,7 @@ function mrz_theme_enqueue_editor_script() {
 		mrz_theme_asset_version( 'assets/js/editor.js' ),
 		true
 	);
-	wp_set_script_translations( 'mrz-theme-editor', 'mrz-theme', MRZ_THEME_DIR . '/languages' );
+	wp_set_script_translations( 'mrz-theme-editor', 'mrz-theme-exp', MRZ_THEME_DIR . '/languages' );
 }
 add_action( 'enqueue_block_editor_assets', 'mrz_theme_enqueue_editor_script' );
 
@@ -232,7 +232,7 @@ function mrz_theme_render_cover_video( $html, $block ) {
 	);
 	$button = sprintf(
 		'<button type="button" class="mrz-section__video-toggle" data-mrz-video-toggle hidden aria-label="%1$s">%2$s</button>',
-		esc_attr__( 'Pause the background video', 'mrz-theme' ),
+		esc_attr__( 'Pause the background video', 'mrz-theme-exp' ),
 		'<svg class="mrz-section__video-icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><svg class="mrz-section__video-icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'
 	);
 

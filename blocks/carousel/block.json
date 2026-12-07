@@ -7,7 +7,7 @@
 	"icon": "slides",
 	"description": "Each block inside is a slide (card, image, testimonial). Native scrolling, keyboard and touch, pause button with autoplay.",
 	"keywords": [ "carousel", "slider", "carrousel" ],
-	"textdomain": "mrz-theme",
+	"textdomain": "mrz-theme-exp",
 	"attributes": {
 		"label": { "type": "string", "default": "" },
 		"perView": { "type": "number", "default": 3 },
