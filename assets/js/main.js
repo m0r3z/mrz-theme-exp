@@ -149,14 +149,19 @@
 		}
 	}
 
-	/* Durée de fermeture (--mrz-menu-close-duration) : le panneau est masqué, la page change, une fois le fondu fini. */
-	function closeDuration() {
-		var value = getComputedStyle( panel ).getPropertyValue( '--mrz-menu-close-duration' ).trim();
+	/* Durée d'une variable CSS du panneau, en millisecondes. */
+	function cssDuration( name, fallback ) {
+		var value = getComputedStyle( panel ).getPropertyValue( name ).trim();
 		var number = parseFloat( value );
 		if ( isNaN( number ) ) {
-			return 300;
+			return fallback;
 		}
 		return /ms$/.test( value ) ? number : number * 1000;
+	}
+
+	/* Durée de fermeture (--mrz-menu-close-duration) : le panneau est masqué, la page change, une fois le fondu fini. */
+	function closeDuration() {
+		return cssDuration( '--mrz-menu-close-duration', 300 );
 	}
 
 	function closeMenu() {
@@ -227,7 +232,45 @@
 		} );
 	} );
 
-	/* Sous-menus : un bouton ouvre ou ferme chaque niveau. */
+	/*
+	 * Sous-menus : un bouton ouvre ou ferme chaque niveau, en déroulant sa hauteur
+	 * (--mrz-mobile-submenu-duration). En JS : une transition CSS vers height: auto ne marche pas sur Safari.
+	 */
+	var reducedMotion = window.matchMedia( '(prefers-reduced-motion: reduce)' );
+
+	function toggleSubmenu( submenu, open ) {
+		// Hauteur réelle à l'instant du clic : un sous-menu en plein mouvement repart d'où il est.
+		var from = submenu.hidden ? 0 : submenu.getBoundingClientRect().height;
+		var fromOpacity = submenu.hidden ? 0 : parseFloat( getComputedStyle( submenu ).opacity );
+		var duration = reducedMotion.matches ? 0 : cssDuration( '--mrz-mobile-submenu-duration', 300 );
+
+		if ( submenu.mrzAnimation ) {
+			submenu.mrzAnimation.cancel();
+			submenu.mrzAnimation = null;
+		}
+		submenu.hidden = false;
+		var to = open ? submenu.scrollHeight : 0;
+
+		if ( ! duration || ! submenu.animate ) {
+			submenu.hidden = ! open;
+			return;
+		}
+
+		submenu.style.overflow = 'hidden';
+		submenu.mrzAnimation = submenu.animate(
+			[
+				{ height: from + 'px', opacity: fromOpacity },
+				{ height: to + 'px', opacity: open ? 1 : 0 },
+			],
+			{ duration: duration, easing: 'ease' }
+		);
+		submenu.mrzAnimation.onfinish = function () {
+			submenu.mrzAnimation = null;
+			submenu.style.overflow = '';
+			submenu.hidden = ! open;
+		};
+	}
+
 	var label = ( window.mrzTheme && window.mrzTheme.i18n && window.mrzTheme.i18n.submenu ) || 'Open submenu';
 	panel.querySelectorAll( '.menu-item-has-children > a' ).forEach( function ( link, index ) {
 		var submenu = link.parentElement.querySelector( ':scope > .sub-menu' );
@@ -250,7 +293,7 @@
 		button.addEventListener( 'click', function () {
 			var isOpen = 'true' === button.getAttribute( 'aria-expanded' );
 			button.setAttribute( 'aria-expanded', isOpen ? 'false' : 'true' );
-			submenu.hidden = isOpen;
+			toggleSubmenu( submenu, ! isOpen );
 		} );
 	} );
 }() );

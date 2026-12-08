@@ -976,11 +976,17 @@
 		align-items: center;
 		justify-content: center;
 		cursor: pointer;
-		transition: transform 0.2s var(--mrz-ease);
+		transition: transform var(--mrz-mobile-submenu-duration) var(--mrz-ease);
 	}
 
 	.mrz-submenu-toggle[aria-expanded="true"] {
 		transform: rotate(180deg);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.mrz-submenu-toggle {
+			transition: none;
+		}
 	}
 
 	/* Boutons */

@@ -228,6 +228,7 @@
 	/* Menu mobile (tous les styles) : ouverture et fermeture. En plein écran, le contenu monte un peu après le fond. */
 	--mrz-menu-open-duration: 0.4s;
 	--mrz-menu-close-duration: 0.25s;
+	--mrz-mobile-submenu-duration: 0.3s; /* déroulé d'un sous-menu du menu mobile */
 	--mrz-burger-duration: 1s; /* rythme des animations du burger (1s : celui du modèle d'origine) */
 
 	/* Formulaire de recherche (header, 404). */

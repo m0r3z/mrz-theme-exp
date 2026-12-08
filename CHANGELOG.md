@@ -1,5 +1,9 @@
 # Changelog
 
+## Non publié
+
+- Menu mobile : les sous-menus se déroulent et s'enroulent en douceur (hauteur et fondu) au lieu d'apparaître d'un coup ; le chevron pivote au même rythme. Durée dans l'enfant : `--mrz-mobile-submenu-duration` (0,3 s). Rien ne bouge si le visiteur limite les animations.
+
 ## 1.1.0 (08/12/2026)
 
 - Burger : nouvelle animation, au choix dans Customizer > Header mobile > « Animation du bouton Menu ». « Un par un » (par défaut) : les traits se retirent l'un après l'autre, puis la croix se trace. « Ensemble » : les traits se retirent en même temps, puis la croix se trace. « Rassemblés » : les traits se rejoignent au milieu, puis pivotent en croix. À la fermeture, l'inverse. Rythme dans l'enfant : `--mrz-burger-duration` (1 s). Remplace le fondu avec rotation, retiré.
