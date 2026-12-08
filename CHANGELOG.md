@@ -1,6 +1,6 @@
 # Changelog
 
-## Non publié
+## 1.2.0 (08/12/2026)
 
 - Menu mobile : les sous-menus se déroulent et s'enroulent en douceur (hauteur et fondu) au lieu d'apparaître d'un coup ; le chevron pivote au même rythme. Durée dans l'enfant : `--mrz-mobile-submenu-duration` (0,3 s). Rien ne bouge si le visiteur limite les animations.
 

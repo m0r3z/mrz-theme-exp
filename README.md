@@ -367,7 +367,7 @@ mrz-theme/
 
 ## État et feuille de route
 
-**Version publiée : 1.1.0 (08/12/2026).** Depuis la 1.0.0, MRZ Theme (passé à l'éditeur de blocs le 05/12/2026) a repris le nom et le dépôt de MRZ Theme Experience, dont il garde l'historique Git. Détail dans [CHANGELOG.md](CHANGELOG.md).
+**Version publiée : 1.2.0 (08/12/2026).** Depuis la 1.0.0, MRZ Theme (passé à l'éditeur de blocs le 05/12/2026) a repris le nom et le dépôt de MRZ Theme Experience, dont il garde l'historique Git. Détail dans [CHANGELOG.md](CHANGELOG.md).
 
 Le thème tourne sur MRZ-Dev, où vit le dépôt ; l'accueil (page 7) sert de recette. Le Monde de la Glace et Domaine des Manguiers passent en production depuis le 07/12/2026 : un nom qui casse demande désormais un chemin de migration pour ces sites. Kayamb sera refait. Les sites bêta, restés sur l'ancien constructeur ACF, sont abandonnés. Les nouveaux sites partent du starter (`starter-mrz-theme`), qui fournit leur thème enfant.
 
