@@ -1,6 +1,6 @@
 # Changelog
 
-## Non publié
+## 1.1.0 (08/12/2026)
 
 - Burger : nouvelle animation, au choix dans Customizer > Header mobile > « Animation du bouton Menu ». « Un par un » (par défaut) : les traits se retirent l'un après l'autre, puis la croix se trace. « Ensemble » : les traits se retirent en même temps, puis la croix se trace. « Rassemblés » : les traits se rejoignent au milieu, puis pivotent en croix. À la fermeture, l'inverse. Rythme dans l'enfant : `--mrz-burger-duration` (1 s). Remplace le fondu avec rotation, retiré.
 - Burger : un seul SVG au lieu de deux ; les classes `.mrz-burger__open` (traits) et `.mrz-burger__close` (croix) restent, sur ses deux groupes. Le bouton porte la classe `.mrz-burger--<effet>` : un nouvel effet n'est qu'un choix de plus et son CSS.
