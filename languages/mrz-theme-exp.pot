@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: MRZ Theme Experience 1.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mrz-theme\n"
+"Project-Id-Version: MRZ Theme Experience 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/mrz-theme-exp\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-07T11:27:28+00:00\n"
+"POT-Creation-Date: 2026-12-08T11:35:58+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: mrz-theme-exp\n"
@@ -78,7 +78,7 @@ msgstr ""
 
 #: inc/admin.php:42
 #: inc/admin.php:43
-#: inc/customizer.php:241
+#: inc/customizer.php:254
 #: inc/page-options.php:59
 msgid "MRZ Theme"
 msgstr ""
@@ -254,12 +254,12 @@ msgid "Quaternary color"
 msgstr ""
 
 #: inc/customizer.php:73
-#: inc/customizer.php:285
+#: inc/customizer.php:298
 msgid "Dark"
 msgstr ""
 
 #: inc/customizer.php:74
-#: inc/customizer.php:284
+#: inc/customizer.php:297
 #: assets/js/editor.js:71
 msgid "Light"
 msgstr ""
@@ -285,313 +285,333 @@ msgid "Paragraphs on the site background, when they differ from the titles. Empt
 msgstr ""
 
 #: inc/customizer.php:144
-msgid "Side panel from the right"
+msgid "One by one: the lines slide away one after the other, then the cross is drawn"
 msgstr ""
 
 #: inc/customizer.php:145
-msgid "Side panel from the left"
+msgid "Together: the lines slide away all at once, then the cross is drawn"
 msgstr ""
 
 #: inc/customizer.php:146
+msgid "Gather: the lines join in the middle, then turn into a cross"
+msgstr ""
+
+#: inc/customizer.php:157
+msgid "Side panel from the right"
+msgstr ""
+
+#: inc/customizer.php:158
+msgid "Side panel from the left"
+msgstr ""
+
+#: inc/customizer.php:159
 msgid "Full screen"
 msgstr ""
 
-#: inc/customizer.php:147
+#: inc/customizer.php:160
 msgid "Drops down below the header"
 msgstr ""
 
-#: inc/customizer.php:250
+#: inc/customizer.php:263
 #: inc/woocommerce-swatches.php:29
 msgid "Colors"
 msgstr ""
 
-#: inc/customizer.php:253
+#: inc/customizer.php:266
 msgid "The site palette. Every color of the theme, the forms and WooCommerce comes from it."
 msgstr ""
 
 #. translators: %s: color name, e.g. "Primary color".
-#: inc/customizer.php:279
+#: inc/customizer.php:292
 #, php-format
 msgid "Text on %s"
 msgstr ""
 
-#: inc/customizer.php:283
+#: inc/customizer.php:296
 msgid "Automatic (best contrast)"
 msgstr ""
 
-#: inc/customizer.php:296
+#: inc/customizer.php:309
 #: inc/page-options.php:94
 msgid "Header"
 msgstr ""
 
-#: inc/customizer.php:308
+#: inc/customizer.php:321
 msgid "Logo for the transparent header"
 msgstr ""
 
-#: inc/customizer.php:309
+#: inc/customizer.php:322
 msgid "Shown before scrolling when the header is transparent. Replaced by the main logo on scroll."
 msgstr ""
 
-#: inc/customizer.php:318
+#: inc/customizer.php:331
 msgid "Logo height on desktop (px)"
 msgstr ""
 
-#: inc/customizer.php:319
+#: inc/customizer.php:332
 msgid "Logo height on mobile (px)"
 msgstr ""
 
-#: inc/customizer.php:343
+#: inc/customizer.php:356
 msgid "Header layout"
 msgstr ""
 
-#: inc/customizer.php:347
+#: inc/customizer.php:360
 msgid "Classic: logo left, menu right"
 msgstr ""
 
-#: inc/customizer.php:348
+#: inc/customizer.php:361
 msgid "Menu left: logo, menu next to it, tools on the right"
 msgstr ""
 
-#: inc/customizer.php:349
+#: inc/customizer.php:362
 msgid "Centered: logo above, menu below"
 msgstr ""
 
-#: inc/customizer.php:350
+#: inc/customizer.php:363
 msgid "Centered logo: main menu on the left, secondary menu and tools on the right"
 msgstr ""
 
-#: inc/customizer.php:351
+#: inc/customizer.php:364
 msgid "Menu button on the left: logo and Menu button, menu and tools on the right"
 msgstr ""
 
-#: inc/customizer.php:360
+#: inc/customizer.php:373
 msgid "Menu button on desktop"
 msgstr ""
 
-#: inc/customizer.php:361
+#: inc/customizer.php:374
 msgid "The Menu button opens the mobile menu panel (style: Mobile header). It shows the Mobile menu if one is assigned, otherwise the main menu."
 msgstr ""
 
-#: inc/customizer.php:365
+#: inc/customizer.php:378
 msgid "No: mobile only"
 msgstr ""
 
-#: inc/customizer.php:366
+#: inc/customizer.php:379
 msgid "Instead of the main menu"
 msgstr ""
 
-#: inc/customizer.php:367
+#: inc/customizer.php:380
 msgid "In addition to the main menu"
 msgstr ""
 
-#: inc/customizer.php:376
+#: inc/customizer.php:389
 msgid "Show the word \"Menu\" next to the Menu button icon"
 msgstr ""
 
-#: inc/customizer.php:386
+#: inc/customizer.php:399
 msgid "Sticky header"
 msgstr ""
 
-#: inc/customizer.php:396
+#: inc/customizer.php:409
 msgid "Hide the header when scrolling down"
 msgstr ""
 
-#: inc/customizer.php:397
+#: inc/customizer.php:410
 msgid "The header slides away when scrolling down and comes back when scrolling up or at the bottom of the page. Works with or without the sticky header."
 msgstr ""
 
-#: inc/customizer.php:407
+#: inc/customizer.php:420
 msgid "Transparent header when applicable"
 msgstr ""
 
-#: inc/customizer.php:408
+#: inc/customizer.php:421
 msgid "The header is transparent over the page until the user scrolls, on pages that start with a Cover block (image or video background). A page can force it or turn it off (MRZ Theme box of the page)."
 msgstr ""
 
-#: inc/customizer.php:418
-#: inc/template-tags.php:253
+#: inc/customizer.php:431
+#: inc/template-tags.php:257
 #: searchform.php:13
 #: searchform.php:17
 msgid "Search"
 msgstr ""
 
-#: inc/customizer.php:419
+#: inc/customizer.php:432
 msgid "Search icon in the header, opening the search form."
 msgstr ""
 
-#: inc/customizer.php:426
+#: inc/customizer.php:439
 msgid "Whole site"
 msgstr ""
 
-#: inc/customizer.php:427
+#: inc/customizer.php:440
 msgid "Posts"
 msgstr ""
 
-#: inc/customizer.php:428
+#: inc/customizer.php:441
 msgid "Pages"
 msgstr ""
 
-#: inc/customizer.php:431
+#: inc/customizer.php:444
 msgid "Products (results shown as a shop page)"
 msgstr ""
 
-#: inc/customizer.php:437
+#: inc/customizer.php:450
 msgid "Search in"
 msgstr ""
 
-#: inc/customizer.php:438
+#: inc/customizer.php:451
 msgid "Content searched by every search form of the site (header, 404 page)."
 msgstr ""
 
-#: inc/customizer.php:449
+#: inc/customizer.php:462
 msgid "Account link"
 msgstr ""
 
-#: inc/customizer.php:450
+#: inc/customizer.php:463
 msgid "Icon linking to the WooCommerce \"My account\" page, next to the cart. Requires WooCommerce."
 msgstr ""
 
-#: inc/customizer.php:460
+#: inc/customizer.php:473
 msgid "Language switcher"
 msgstr ""
 
-#: inc/customizer.php:461
+#: inc/customizer.php:474
 msgid "Shown when Polylang is active, in the header and the mobile menu."
 msgstr ""
 
-#: inc/customizer.php:465
+#: inc/customizer.php:478
 msgid "Codes (FR, EN)"
 msgstr ""
 
-#: inc/customizer.php:466
+#: inc/customizer.php:479
 msgid "Flags"
 msgstr ""
 
-#: inc/customizer.php:467
+#: inc/customizer.php:480
 msgid "Flags and codes"
 msgstr ""
 
-#: inc/customizer.php:476
+#: inc/customizer.php:489
 msgid "Mobile header"
 msgstr ""
 
-#: inc/customizer.php:485
+#: inc/customizer.php:498
 msgid "Sticky header on mobile"
 msgstr ""
 
-#: inc/customizer.php:495
+#: inc/customizer.php:508
 #: parts/mobile-menu/offcanvas.php:24
 msgid "Mobile menu"
 msgstr ""
 
-#: inc/customizer.php:496
+#: inc/customizer.php:509
 msgid "How the menu opens. Its look (background, blur, hover) is styled in the child theme."
 msgstr ""
 
-#: inc/customizer.php:507
+#: inc/customizer.php:520
+msgid "Menu button animation"
+msgstr ""
+
+#: inc/customizer.php:521
+msgid "How the menu button turns into a close button. Its speed is set in the child theme."
+msgstr ""
+
+#: inc/customizer.php:532
 msgid "Mobile breakpoint (px)"
 msgstr ""
 
-#: inc/customizer.php:508
+#: inc/customizer.php:533
 msgid "Below this width, the menu collapses into the mobile menu. Raise it when the menu has many items."
 msgstr ""
 
-#: inc/customizer.php:523
+#: inc/customizer.php:548
 msgid "Page transitions"
 msgstr ""
 
-#: inc/customizer.php:525
+#: inc/customizer.php:550
 msgid "Uses the browser View Transitions API: no JavaScript. Browsers without support simply load the page normally."
 msgstr ""
 
-#: inc/customizer.php:533
+#: inc/customizer.php:558
 msgid "Animated page transitions"
 msgstr ""
 
-#: inc/customizer.php:543
+#: inc/customizer.php:568
 msgid "Transition effect"
 msgstr ""
 
-#: inc/customizer.php:547
+#: inc/customizer.php:572
 #: assets/js/editor.js:53
 msgid "Fade"
 msgstr ""
 
-#: inc/customizer.php:548
+#: inc/customizer.php:573
 msgid "Slide up"
 msgstr ""
 
-#: inc/customizer.php:549
+#: inc/customizer.php:574
 msgid "Curtain: a color sweeps the screen"
 msgstr ""
 
-#: inc/customizer.php:550
+#: inc/customizer.php:575
 msgid "Zoom: the page steps back, the next one comes forward"
 msgstr ""
 
-#: inc/customizer.php:559
+#: inc/customizer.php:584
 msgid "Color between the two pages"
 msgstr ""
 
-#: inc/customizer.php:560
+#: inc/customizer.php:585
 msgid "The page fades out to this color, then the next page comes in: the two pages never overlap."
 msgstr ""
 
-#: inc/customizer.php:571
+#: inc/customizer.php:596
 msgid "Curtain direction"
 msgstr ""
 
-#: inc/customizer.php:579
+#: inc/customizer.php:604
 msgid "Upward"
 msgstr ""
 
-#: inc/customizer.php:580
+#: inc/customizer.php:605
 msgid "Downward"
 msgstr ""
 
-#: inc/customizer.php:581
+#: inc/customizer.php:606
 #: blocks/marquee/index.js:53
 msgid "To the left"
 msgstr ""
 
-#: inc/customizer.php:582
+#: inc/customizer.php:607
 #: blocks/marquee/index.js:54
 msgid "To the right"
 msgstr ""
 
-#: inc/customizer.php:591
+#: inc/customizer.php:616
 msgid "Duration (ms)"
 msgstr ""
 
-#: inc/customizer.php:606
+#: inc/customizer.php:631
 msgid "General"
 msgstr ""
 
-#: inc/customizer.php:615
+#: inc/customizer.php:640
 msgid "Content width (px)"
 msgstr ""
 
-#: inc/customizer.php:630
+#: inc/customizer.php:655
 msgid "Animated highlight of the colored word"
 msgstr ""
 
-#: inc/customizer.php:631
+#: inc/customizer.php:656
 msgid "The word between <em> and </em> in a title gets highlighted when the title comes into view, like the scroll animations (once or on each pass)."
 msgstr ""
 
-#: inc/customizer.php:641
+#: inc/customizer.php:666
 msgid "Play scroll animations only once"
 msgstr ""
 
-#: inc/customizer.php:642
+#: inc/customizer.php:667
 msgid "Once an element has appeared, it stays, even when scrolling back up and down again. Unchecked: the animation plays when scrolling down, and in reverse when scrolling back up."
 msgstr ""
 
-#: inc/customizer.php:652
+#: inc/customizer.php:677
 msgid "404 page"
 msgstr ""
 
-#: inc/customizer.php:653
+#: inc/customizer.php:678
 msgid "Page displayed when a URL does not exist. The real 404 status is kept for search engines."
 msgstr ""
 
@@ -819,36 +839,36 @@ msgstr ""
 msgid "Secondary menu"
 msgstr ""
 
-#: inc/template-tags.php:152
+#: inc/template-tags.php:156
 msgctxt "menu button"
 msgid "Menu"
 msgstr ""
 
-#: inc/template-tags.php:154
+#: inc/template-tags.php:158
 #: parts/mobile-menu/offcanvas.php:20
 msgid "Close menu"
 msgstr ""
 
-#: inc/template-tags.php:154
+#: inc/template-tags.php:158
 msgid "Open menu"
 msgstr ""
 
-#: inc/template-tags.php:270
+#: inc/template-tags.php:274
 msgid "My account"
 msgstr ""
 
-#: inc/template-tags.php:286
+#: inc/template-tags.php:290
 #: inc/woocommerce.php:685
 msgid "Cart"
 msgstr ""
 
 #. translators: %s: search query.
-#: inc/template-tags.php:332
+#: inc/template-tags.php:336
 #, php-format
 msgid "Search results for \"%s\""
 msgstr ""
 
-#: inc/template-tags.php:338
+#: inc/template-tags.php:342
 msgid "Latest articles"
 msgstr ""
 

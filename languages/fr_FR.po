@@ -19,11 +19,10 @@ msgstr ""
 msgid "MRZ Theme Experience"
 msgstr "MRZ Theme Experience"
 
-#: style.css
 #: inc/admin.php:42
 #: inc/admin.php:43
-#: inc/customizer.php:241
-#: inc/page-options.php:61
+#: inc/customizer.php:254
+#: inc/page-options.php:59
 msgid "MRZ Theme"
 msgstr "MRZ Theme"
 
@@ -79,20 +78,20 @@ msgstr "Options du thème"
 msgid "Open submenu"
 msgstr "Ouvrir le sous-menu"
 
-#: inc/woocommerce.php:258
-#: assets/js/editor.js:49
-#: assets/js/editor.js:68
+#: inc/woocommerce.php:268
+#: assets/js/editor.js:51
+#: assets/js/editor.js:70
 msgid "None"
 msgstr "Aucun"
 
 #: inc/customizer.php:74
-#: inc/customizer.php:284
-#: assets/js/editor.js:69
+#: inc/customizer.php:297
+#: assets/js/editor.js:71
 msgid "Light"
 msgstr "Clair"
 
 #: inc/customizer.php:73
-#: inc/customizer.php:285
+#: inc/customizer.php:298
 msgid "Dark"
 msgstr "Sombre"
 
@@ -108,124 +107,124 @@ msgstr "Normal"
 msgid "Global section"
 msgstr "Section globale"
 
-#: inc/customizer.php:296
-#: inc/page-options.php:96
+#: inc/customizer.php:309
+#: inc/page-options.php:94
 msgid "Header"
 msgstr "Header"
 
-#: inc/customizer.php:308
+#: inc/customizer.php:321
 msgid "Logo for the transparent header"
 msgstr "Logo du header transparent"
 
-#: inc/customizer.php:309
+#: inc/customizer.php:322
 msgid "Shown before scrolling when the header is transparent. Replaced by the main logo on scroll."
 msgstr "Affiché avant le défilement quand le header est transparent. Remplacé par le logo principal au défilement."
 
-#: inc/customizer.php:318
+#: inc/customizer.php:331
 msgid "Logo height on desktop (px)"
 msgstr "Hauteur du logo sur ordinateur (px)"
 
-#: inc/customizer.php:319
+#: inc/customizer.php:332
 msgid "Logo height on mobile (px)"
 msgstr "Hauteur du logo sur mobile (px)"
 
-#: inc/customizer.php:343
+#: inc/customizer.php:356
 msgid "Header layout"
 msgstr "Disposition du header"
 
-#: inc/customizer.php:347
+#: inc/customizer.php:360
 msgid "Classic: logo left, menu right"
 msgstr "Classique : logo à gauche, menu à droite"
 
-#: inc/customizer.php:349
+#: inc/customizer.php:362
 msgid "Centered: logo above, menu below"
 msgstr "Centrée : logo au-dessus, menu en dessous"
 
-#: inc/customizer.php:386
+#: inc/customizer.php:399
 msgid "Sticky header"
 msgstr "Header fixe au défilement"
 
-#: inc/customizer.php:407
+#: inc/customizer.php:420
 msgid "Transparent header when applicable"
 msgstr "Header transparent quand c'est possible"
 
-#: inc/customizer.php:418
-#: inc/template-tags.php:253
+#: inc/customizer.php:431
+#: inc/template-tags.php:257
 #: searchform.php:13
 #: searchform.php:17
 msgid "Search"
 msgstr "Recherche"
 
-#: inc/customizer.php:419
+#: inc/customizer.php:432
 msgid "Search icon in the header, opening the search form."
 msgstr "Icône de recherche dans le header, qui ouvre le formulaire de recherche."
 
-#: inc/customizer.php:449
+#: inc/customizer.php:462
 msgid "Account link"
 msgstr "Lien vers le compte"
 
-#: inc/customizer.php:450
+#: inc/customizer.php:463
 msgid "Icon linking to the WooCommerce \"My account\" page, next to the cart. Requires WooCommerce."
 msgstr "Icône vers la page « Mon compte » de WooCommerce, à côté du panier. Nécessite WooCommerce."
 
-#: inc/customizer.php:476
+#: inc/customizer.php:489
 msgid "Mobile header"
 msgstr "Header mobile"
 
-#: inc/customizer.php:485
+#: inc/customizer.php:498
 msgid "Sticky header on mobile"
 msgstr "Header fixe sur mobile"
 
-#: inc/customizer.php:507
+#: inc/customizer.php:532
 msgid "Mobile breakpoint (px)"
 msgstr "Point de rupture mobile (px)"
 
-#: inc/customizer.php:508
+#: inc/customizer.php:533
 msgid "Below this width, the menu collapses into the mobile menu. Raise it when the menu has many items."
 msgstr "Sous cette largeur, le menu passe en menu mobile. À augmenter quand le menu a beaucoup d'entrées."
 
-#: inc/customizer.php:523
+#: inc/customizer.php:548
 msgid "Page transitions"
 msgstr "Transitions de page"
 
-#: inc/customizer.php:525
+#: inc/customizer.php:550
 msgid "Uses the browser View Transitions API: no JavaScript. Browsers without support simply load the page normally."
 msgstr "Utilise la View Transitions API du navigateur, sans JavaScript. Les navigateurs qui ne la gèrent pas chargent simplement la page."
 
-#: inc/customizer.php:533
+#: inc/customizer.php:558
 msgid "Animated page transitions"
 msgstr "Transitions animées entre les pages"
 
-#: inc/customizer.php:543
+#: inc/customizer.php:568
 msgid "Transition effect"
 msgstr "Effet de transition"
 
-#: inc/customizer.php:547
-#: assets/js/editor.js:51
+#: inc/customizer.php:572
+#: assets/js/editor.js:53
 msgid "Fade"
 msgstr "Fondu"
 
-#: inc/customizer.php:548
+#: inc/customizer.php:573
 msgid "Slide up"
 msgstr "Glissement vers le haut"
 
-#: inc/customizer.php:591
+#: inc/customizer.php:616
 msgid "Duration (ms)"
 msgstr "Durée (ms)"
 
-#: inc/customizer.php:606
+#: inc/customizer.php:631
 msgid "General"
 msgstr "Général"
 
-#: inc/customizer.php:615
+#: inc/customizer.php:640
 msgid "Content width (px)"
 msgstr "Largeur du contenu (px)"
 
-#: inc/customizer.php:652
+#: inc/customizer.php:677
 msgid "404 page"
 msgstr "Page 404"
 
-#: inc/customizer.php:653
+#: inc/customizer.php:678
 msgid "Page displayed when a URL does not exist. The real 404 status is kept for search engines."
 msgstr "Page affichée quand une adresse n'existe pas. Le vrai statut 404 est conservé pour les moteurs de recherche."
 
@@ -265,7 +264,8 @@ msgstr "WooCommerce : avant la liste des produits"
 msgid "WooCommerce: after a product"
 msgstr "WooCommerce : après un produit"
 
-#: inc/admin.php
+#: inc/admin.php:68
+#: inc/admin.php:69
 msgid "Patterns"
 msgstr "Compositions"
 
@@ -282,45 +282,45 @@ msgstr "Ajouter une section globale"
 msgid "Edit the global section"
 msgstr "Modifier la section globale"
 
-#: inc/global-sections.php:319
+#: inc/global-sections.php:347
 msgid "Where it shows"
 msgstr "Où elle s'affiche"
 
 #. translators: %s: list of content types or pages.
-#: inc/global-sections.php:356
+#: inc/global-sections.php:384
 #, php-format
 msgid "only on %s"
 msgstr "seulement sur %s"
 
 #. translators: %s: list of content types or pages.
-#: inc/global-sections.php:359
+#: inc/global-sections.php:387
 #, php-format
 msgid "everywhere except %s"
 msgstr "partout sauf sur %s"
 
-#: inc/global-sections.php:361
+#: inc/global-sections.php:389
 msgid "whole site"
 msgstr "tout le site"
 
 #. translators: 1: location, 2: where it shows, 3: priority.
-#: inc/global-sections.php:365
+#: inc/global-sections.php:393
 #, php-format
 msgid "%1$s, %2$s (priority %3$d)"
 msgstr "%1$s, %2$s (priorité %3$d)"
 
-#: inc/page-options.php:79
+#: inc/page-options.php:77
 msgid "Hide the header"
 msgstr "Masquer le header"
 
-#: inc/page-options.php:92
+#: inc/page-options.php:90
 msgid "Default (theme setting)"
 msgstr "Par défaut (réglage du thème)"
 
-#: inc/page-options.php:93
+#: inc/page-options.php:91
 msgid "Transparent"
 msgstr "Transparent"
 
-#: inc/page-options.php:94
+#: inc/page-options.php:92
 msgid "Not transparent"
 msgstr "Non transparent"
 
@@ -336,47 +336,47 @@ msgstr "Menu secondaire (header, à droite)"
 msgid "Mobile menu (falls back to primary)"
 msgstr "Menu mobile (à défaut, le menu principal)"
 
-#: inc/template-tags.php:81
+#: inc/template-tags.php:78
 msgid "Main menu"
 msgstr "Menu principal"
 
-#: inc/template-tags.php:102
-#: parts/mobile-menu/offcanvas.php:38
+#: inc/template-tags.php:99
+#: parts/mobile-menu/offcanvas.php:39
 msgid "Secondary menu"
 msgstr "Menu secondaire"
 
-#: inc/template-tags.php:154
+#: inc/template-tags.php:158
 msgid "Open menu"
 msgstr "Ouvrir le menu"
 
-#: inc/template-tags.php:270
+#: inc/template-tags.php:274
 msgid "My account"
 msgstr "Mon compte"
 
-#: inc/template-tags.php:286
-#: inc/woocommerce.php:675
+#: inc/template-tags.php:290
+#: inc/woocommerce.php:685
 msgid "Cart"
 msgstr "Panier"
 
 #. translators: %s: search query.
-#: inc/template-tags.php:332
+#: inc/template-tags.php:336
 #, php-format
 msgid "Search results for \"%s\""
 msgstr "Résultats de recherche pour « %s »"
 
-#: inc/template-tags.php:338
+#: inc/template-tags.php:342
 msgid "Latest articles"
 msgstr "Derniers articles"
 
 #: inc/carousel.php:112
-#: inc/lightbox.php:34
+#: inc/lightbox.php:33
 #: index.php:44
 #: parts/content/single.php:58
 msgid "Previous"
 msgstr "Précédent"
 
 #: inc/carousel.php:121
-#: inc/lightbox.php:35
+#: inc/lightbox.php:34
 #: index.php:45
 #: parts/content/single.php:59
 msgid "Next"
@@ -386,16 +386,17 @@ msgstr "Suivant"
 msgid "Nothing was found here."
 msgstr "Aucun résultat ici."
 
-#: parts/mobile-menu/offcanvas.php:17
+#: parts/mobile-menu/offcanvas.php:18
 msgid "Menu"
 msgstr "Menu"
 
-#: parts/mobile-menu/offcanvas.php:19
+#: inc/template-tags.php:158
+#: parts/mobile-menu/offcanvas.php:20
 msgid "Close menu"
 msgstr "Fermer le menu"
 
-#: inc/customizer.php:495
-#: parts/mobile-menu/offcanvas.php:23
+#: inc/customizer.php:508
+#: parts/mobile-menu/offcanvas.php:24
 msgid "Mobile menu"
 msgstr "Menu mobile"
 
@@ -415,28 +416,28 @@ msgstr "Couleur tertiaire"
 msgid "Borders and lines"
 msgstr "Bordures et traits"
 
-#: inc/customizer.php:144
+#: inc/customizer.php:157
 msgid "Side panel from the right"
 msgstr "Panneau latéral à droite"
 
-#: inc/customizer.php:145
+#: inc/customizer.php:158
 msgid "Side panel from the left"
 msgstr "Panneau latéral à gauche"
 
-#: inc/customizer.php:146
+#: inc/customizer.php:159
 msgid "Full screen"
 msgstr "Plein écran"
 
-#: inc/customizer.php:147
+#: inc/customizer.php:160
 msgid "Drops down below the header"
 msgstr "Déroulé sous le header"
 
-#: inc/customizer.php:250
+#: inc/customizer.php:263
 #: inc/woocommerce-swatches.php:29
 msgid "Colors"
 msgstr "Couleurs"
 
-#: inc/customizer.php:496
+#: inc/customizer.php:509
 msgid "How the menu opens. Its look (background, blur, hover) is styled in the child theme."
 msgstr "La façon dont le menu s'ouvre. Son apparence (fond, flou, survol) se règle dans le thème enfant."
 
@@ -464,11 +465,11 @@ msgstr "Texte sur fond sombre ; aussi un fond de la palette."
 msgid "Empty: white. The text takes Dark or Light, whichever reads best on it."
 msgstr "Vide : blanc. Le texte prend Sombre ou Clair, celle qui se lit le mieux dessus."
 
-#: inc/customizer.php:253
+#: inc/customizer.php:266
 msgid "The site palette. Every color of the theme, the forms and WooCommerce comes from it."
 msgstr "La palette du site. Toutes les couleurs du thème, des formulaires et de WooCommerce en viennent."
 
-#: inc/customizer.php:283
+#: inc/customizer.php:296
 msgid "Automatic (best contrast)"
 msgstr "Automatique (meilleur contraste)"
 
@@ -476,19 +477,19 @@ msgstr "Automatique (meilleur contraste)"
 msgid "Body text"
 msgstr "Texte courant"
 
-#: inc/customizer.php:465
+#: inc/customizer.php:478
 msgid "Codes (FR, EN)"
 msgstr "Codes (FR, EN)"
 
-#: inc/customizer.php:466
+#: inc/customizer.php:479
 msgid "Flags"
 msgstr "Drapeaux"
 
-#: inc/customizer.php:467
+#: inc/customizer.php:480
 msgid "Flags and codes"
 msgstr "Drapeaux et codes"
 
-#: inc/customizer.php:460
+#: inc/customizer.php:473
 msgid "Language switcher"
 msgstr "Sélecteur de langue"
 
@@ -496,12 +497,12 @@ msgstr "Sélecteur de langue"
 msgid "Paragraphs on the site background, when they differ from the titles. Empty: same as the titles. Colored sections are not affected."
 msgstr "Paragraphes sur le fond du site, quand ils diffèrent des titres. Vide : comme les titres. Les sections de couleur ne changent pas."
 
-#: inc/customizer.php:461
+#: inc/customizer.php:474
 msgid "Shown when Polylang is active, in the header and the mobile menu."
 msgstr "Affiché quand Polylang est actif, dans le header et le menu mobile."
 
 #. translators: %s: color name, e.g. "Primary color".
-#: inc/customizer.php:279
+#: inc/customizer.php:292
 #, php-format
 msgid "Text on %s"
 msgstr "Texte sur : %s"
@@ -531,11 +532,11 @@ msgstr "Relancer le carrousel"
 msgid "carousel"
 msgstr "carrousel"
 
-#: inc/customizer.php:580
+#: inc/customizer.php:605
 msgid "Downward"
 msgstr "Vers le bas"
 
-#: inc/customizer.php:582
+#: inc/customizer.php:607
 #: blocks/marquee/index.js:54
 msgid "To the right"
 msgstr "Vers la droite"
@@ -548,54 +549,53 @@ msgstr "Surtitre"
 msgid "Left"
 msgstr "À gauche"
 
-#: inc/customizer.php:348
+#: inc/customizer.php:361
 msgid "Menu left: logo, menu next to it, tools on the right"
 msgstr "Menu à gauche : logo, menu juste après, outils à droite"
 
-#: inc/customizer.php:549
+#: inc/customizer.php:574
 msgid "Curtain: a color sweeps the screen"
 msgstr "Rideau : une couleur balaie l'écran"
 
-#: inc/customizer.php:550
+#: inc/customizer.php:575
 msgid "Zoom: the page steps back, the next one comes forward"
 msgstr "Zoom : la page recule, la suivante s'avance"
 
-#: inc/customizer.php:571
+#: inc/customizer.php:596
 msgid "Curtain direction"
 msgstr "Sens du rideau"
 
-#: inc/customizer.php:579
+#: inc/customizer.php:604
 msgid "Upward"
 msgstr "Vers le haut"
 
-#: inc/customizer.php:581
+#: inc/customizer.php:606
 #: blocks/marquee/index.js:53
 msgid "To the left"
 msgstr "Vers la gauche"
 
-#: inc/customizer.php:350
+#: inc/customizer.php:363
 msgid "Centered logo: main menu on the left, secondary menu and tools on the right"
 msgstr "Logo centré : menu principal à gauche, menu secondaire et outils à droite"
 
-#: assets/js/editor.js:64
+#: assets/js/editor.js:66
 msgid "Parallax"
 msgstr "Parallaxe"
 
-#: assets/js/editor.js:70
+#: assets/js/editor.js:72
 msgid "Medium"
 msgstr "Moyenne"
 
-#: inc/customizer.php:630
+#: inc/customizer.php:655
 msgid "Animated highlight of the colored word"
 msgstr "Surlignage animé du mot en couleur"
 
-#: inc/customizer.php:631
+#: inc/customizer.php:656
 msgid "The word between <em> and </em> in a title gets highlighted when the title comes into view, like the scroll animations (once or on each pass)."
 msgstr "Le mot entre <em> et </em> d’un titre se surligne quand le titre arrive à l’écran, comme les animations au défilement (une seule fois ou à chaque passage)."
 
-#: inc/blocks.php:233
+#: inc/blocks.php:235
 #: inc/video.php:31
-#: inc/video.php:63
 msgid "Pause the background video"
 msgstr "Mettre en pause la vidéo de fond"
 
@@ -603,29 +603,29 @@ msgstr "Mettre en pause la vidéo de fond"
 msgid "Play the background video"
 msgstr "Lire la vidéo de fond"
 
-#: inc/lightbox.php:32
+#: inc/lightbox.php:31
 msgid "Image viewer"
 msgstr "Visionneuse d'images"
 
-#: inc/lightbox.php:33
-#: inc/woocommerce.php:645
+#: inc/lightbox.php:32
+#: inc/woocommerce.php:655
 msgid "Close"
 msgstr "Fermer"
 
-#: inc/lightbox.php:36
+#: inc/lightbox.php:35
 msgid "Show actual size"
 msgstr "Afficher en taille réelle"
 
-#: inc/lightbox.php:37
+#: inc/lightbox.php:36
 msgid "Fit to screen"
 msgstr "Ajuster à l'écran"
 
-#: inc/lightbox.php:38
+#: inc/lightbox.php:37
 msgid "Video"
 msgstr "Vidéo"
 
 #. translators: 1: position, 2: number of items.
-#: inc/lightbox.php:40
+#: inc/lightbox.php:39
 #, php-format
 msgid "%1$s / %2$s"
 msgstr "%1$s / %2$s"
@@ -646,7 +646,7 @@ msgstr "Rapide"
 msgid "Direction"
 msgstr "Sens"
 
-#: blocks/marquee/render.php:84
+#: blocks/marquee/render.php:85
 #: inc/modules.php:21
 msgid "Pause the scrolling band"
 msgstr "Mettre en pause le bandeau défilant"
@@ -655,119 +655,119 @@ msgstr "Mettre en pause le bandeau défilant"
 msgid "Play the scrolling band"
 msgstr "Lire le bandeau défilant"
 
-#: blocks/anchors/render.php:28
+#: blocks/anchors/render.php:35
 msgid "On this page"
 msgstr "Sur cette page"
 
-#: inc/customizer.php:559
+#: inc/customizer.php:584
 msgid "Color between the two pages"
 msgstr "Couleur entre les deux pages"
 
-#: inc/customizer.php:560
+#: inc/customizer.php:585
 msgid "The page fades out to this color, then the next page comes in: the two pages never overlap."
 msgstr "La page s'efface sur cette couleur, puis la suivante arrive : les deux pages ne se superposent jamais."
 
 #. translators: %d: réduction en pourcentage.
-#: inc/woocommerce.php:366
+#: inc/woocommerce.php:376
 #, php-format
 msgid "-%d%%"
 msgstr "-%d %%"
 
-#: inc/woocommerce.php:108
+#: inc/woocommerce.php:118
 msgid "Add to cart without reloading the product page"
 msgstr "Ajout au panier sans recharger la fiche produit"
 
-#: inc/woocommerce.php:94
+#: inc/woocommerce.php:104
 msgid "Cart icon"
 msgstr "Icône du panier"
 
-#: inc/woocommerce.php:678
+#: inc/woocommerce.php:688
 msgid "Close the cart"
 msgstr "Fermer le panier"
 
-#: inc/woocommerce.php:696
+#: inc/woocommerce.php:706
 msgid "Continue shopping"
 msgstr "Continuer les achats"
 
-#: inc/woocommerce.php:649
-#: inc/woocommerce.php:781
+#: inc/woocommerce.php:659
+#: inc/woocommerce.php:791
 msgid "Decrease quantity"
 msgstr "Diminuer la quantité"
 
-#: inc/woocommerce.php:119
+#: inc/woocommerce.php:129
 msgid "Description, additional information and reviews"
 msgstr "Description, informations complémentaires et avis"
 
-#: inc/woocommerce.php:257
+#: inc/woocommerce.php:267
 msgid "Discount (\"-20%\")"
 msgstr "Réduction (« -20 % »)"
 
-#: inc/woocommerce.php:99
+#: inc/woocommerce.php:109
 msgid "Goes to the cart page"
 msgstr "Mène à la page Panier"
 
-#: inc/woocommerce.php:650
-#: inc/woocommerce.php:786
+#: inc/woocommerce.php:660
+#: inc/woocommerce.php:796
 msgid "Increase quantity"
 msgstr "Augmenter la quantité"
 
-#: inc/woocommerce.php:124
+#: inc/woocommerce.php:134
 msgid "Next to the images, under the add to cart button"
 msgstr "À côté des images, sous le bouton d'ajout au panier"
 
-#: inc/woocommerce.php:242
+#: inc/woocommerce.php:252
 msgid "Number of results"
 msgstr "Nombre de résultats"
 
-#: inc/woocommerce.php:98
+#: inc/woocommerce.php:108
 msgid "Opens a cart panel on the right"
 msgstr "Ouvre un panneau du panier à droite"
 
-#: inc/woocommerce.php:267
+#: inc/woocommerce.php:277
 msgid "Plus and minus buttons around the quantity"
 msgstr "Boutons plus et moins autour de la quantité"
 
-#: inc/woocommerce.php:192
+#: inc/woocommerce.php:202
 msgid "Products per page"
 msgstr "Produits par page"
 
-#: inc/woocommerce.php:163
+#: inc/woocommerce.php:173
 msgid "Products per row"
 msgstr "Produits par ligne"
 
-#: inc/woocommerce.php:178
+#: inc/woocommerce.php:188
 msgid "Products per row on mobile"
 msgstr "Produits par ligne sur mobile"
 
-#: inc/woocommerce.php:252
+#: inc/woocommerce.php:262
 msgid "Sale badge"
 msgstr "Badge promo"
 
-#: inc/woocommerce.php:85
+#: inc/woocommerce.php:95
 msgid "Shop"
 msgstr "Boutique"
 
-#: inc/woocommerce.php:120
+#: inc/woocommerce.php:130
 msgid "Shown as accordions instead of tabs."
 msgstr "Affichés en accordéons, sans onglets."
 
-#: inc/woocommerce.php:232
+#: inc/woocommerce.php:242
 msgid "Sorting menu"
 msgstr "Menu de tri"
 
-#: inc/woocommerce.php:256
+#: inc/woocommerce.php:266
 msgid "Text (\"Sale!\")"
 msgstr "Texte (« Promo ! »)"
 
-#: inc/woocommerce.php:651
+#: inc/woocommerce.php:661
 msgid "The product could not be added to the cart. Please try again."
 msgstr "Le produit n'a pas pu être ajouté au panier. Veuillez réessayer."
 
-#: inc/woocommerce.php:109
+#: inc/woocommerce.php:119
 msgid "The product lists follow the WooCommerce setting (Settings > Products)."
 msgstr "Les listes de produits suivent le réglage de WooCommerce (Réglages > Produits)."
 
-#: inc/woocommerce.php:125
+#: inc/woocommerce.php:135
 msgid "Under the images, full width"
 msgstr "Sous les images, pleine largeur"
 
@@ -775,35 +775,35 @@ msgstr "Sous les images, pleine largeur"
 msgid "Arrow link"
 msgstr "Lien fléché"
 
-#: inc/customizer.php:360
+#: inc/customizer.php:373
 msgid "Menu button on desktop"
 msgstr "Bouton Menu sur ordinateur"
 
-#: inc/customizer.php:361
+#: inc/customizer.php:374
 msgid "The Menu button opens the mobile menu panel (style: Mobile header). It shows the Mobile menu if one is assigned, otherwise the main menu."
 msgstr "Le bouton Menu ouvre le panneau du menu mobile (style : Header mobile). Il affiche le menu Mobile s'il est affecté, sinon le menu principal."
 
-#: inc/customizer.php:365
+#: inc/customizer.php:378
 msgid "No: mobile only"
 msgstr "Non : sur mobile seulement"
 
-#: inc/customizer.php:366
+#: inc/customizer.php:379
 msgid "Instead of the main menu"
 msgstr "À la place du menu principal"
 
-#: inc/customizer.php:367
+#: inc/customizer.php:380
 msgid "In addition to the main menu"
 msgstr "En plus du menu principal"
 
-#: inc/customizer.php:376
+#: inc/customizer.php:389
 msgid "Show the word \"Menu\" next to the Menu button icon"
 msgstr "Écrire « Menu » à côté de l'icône du bouton Menu"
 
-#: inc/customizer.php:408
+#: inc/customizer.php:421
 msgid "The header is transparent over the page until the user scrolls, on pages that start with a Cover block (image or video background). A page can force it or turn it off (MRZ Theme box of the page)."
 msgstr "Le header est transparent par-dessus la page jusqu'au défilement, sur les pages qui commencent par un bloc Couverture (image ou vidéo de fond). Une page peut le forcer ou le couper (boîte MRZ Theme de la page)."
 
-#: inc/template-tags.php:152
+#: inc/template-tags.php:156
 msgctxt "menu button"
 msgid "Menu"
 msgstr "Menu"
@@ -812,15 +812,15 @@ msgstr "Menu"
 msgid "Top bar (above the header, hidden on scroll)"
 msgstr "Bandeau au-dessus du header (masqué au défilement)"
 
-#: inc/customizer.php:641
+#: inc/customizer.php:666
 msgid "Play scroll animations only once"
 msgstr "Jouer les animations au défilement une seule fois"
 
-#: inc/customizer.php:642
+#: inc/customizer.php:667
 msgid "Once an element has appeared, it stays, even when scrolling back up and down again. Unchecked: the animation plays when scrolling down, and in reverse when scrolling back up."
 msgstr "Un élément apparu reste affiché, même si on remonte puis redescend. Décoché : l’animation se joue en descendant, et à l’envers en remontant."
 
-#: inc/woocommerce.php:646
+#: inc/woocommerce.php:656
 msgid "out of stock"
 msgstr "en rupture de stock"
 
@@ -843,46 +843,46 @@ msgid "Shown as a round swatch on the product page. Empty: the name is shown ins
 msgstr "Affichée en rond de couleur sur la fiche produit. Vide : le nom s’affiche à la place."
 
 #. translators: %s: couleur choisie, après le libellé de l'attribut (« Couleur : Moutarde »).
-#: inc/woocommerce.php:648
+#: inc/woocommerce.php:658
 #, php-format
 msgid ": %s"
 msgstr " : %s"
 
 #. translators: %s: nom du produit.
-#: inc/woocommerce.php:785
+#: inc/woocommerce.php:795
 #, php-format
 msgid "Quantity of %s"
 msgstr "Quantité de %s"
 
-#: inc/woocommerce.php:206
+#: inc/woocommerce.php:216
 msgid "Related products"
 msgstr "Produits similaires"
 
-#: inc/woocommerce.php:207
+#: inc/woocommerce.php:217
 msgid "Number shown under the product page, on one row. 0: none."
 msgstr "Nombre affiché sous la fiche produit, sur une ligne. 0 : aucun."
 
-#: inc/woocommerce.php:164
+#: inc/woocommerce.php:174
 msgid "Shop and categories. The [products] shortcode keeps its own columns."
 msgstr "Boutique et catégories. Le shortcode [products] garde ses propres colonnes."
 
-#: inc/woocommerce.php:931
+#: inc/woocommerce.php:957
 msgid "Don’t have an account yet?"
 msgstr "Vous n’avez pas encore de compte ?"
 
-#: inc/woocommerce.php:933
+#: inc/woocommerce.php:959
 msgid "Sign up"
 msgstr "S’inscrire"
 
-#: inc/woocommerce.php:944
+#: inc/woocommerce.php:970
 msgid "Already have an account?"
 msgstr "Vous avez déjà un compte ?"
 
-#: inc/woocommerce.php:946
+#: inc/woocommerce.php:972
 msgid "Log in"
 msgstr "Se connecter"
 
-#: inc/woocommerce.php:962
+#: inc/woocommerce.php:988
 msgid "Back to log in"
 msgstr "Retour à la connexion"
 
@@ -934,91 +934,91 @@ msgstr "Afficher les articles précédent et suivant"
 msgid "Links at the bottom of a single post, before the comments."
 msgstr "Liens en bas de l’article seul, avant les commentaires."
 
-#: inc/woocommerce.php:134
-#: inc/woocommerce.php:521
+#: inc/woocommerce.php:144
+#: inc/woocommerce.php:531
 msgid "Product images"
 msgstr "Images du produit"
 
-#: inc/woocommerce.php:135
+#: inc/woocommerce.php:145
 msgid "Stacked: every image one under the other, the product details stay on screen while scrolling. On mobile, stacked images are swiped sideways, and side thumbnails go under the image."
 msgstr "Images empilées : toutes les images les unes sous les autres, la fiche du produit reste à l'écran pendant le défilement. Sur mobile, les images empilées se font glisser de côté, et les miniatures placées sur le côté passent sous l'image."
 
-#: inc/woocommerce.php:139
+#: inc/woocommerce.php:149
 msgid "Slideshow, thumbnails below"
 msgstr "Diaporama, miniatures dessous"
 
-#: inc/woocommerce.php:140
+#: inc/woocommerce.php:150
 msgid "Slideshow, thumbnails on the left"
 msgstr "Diaporama, miniatures à gauche"
 
-#: inc/woocommerce.php:141
+#: inc/woocommerce.php:151
 msgid "Slideshow, thumbnails on the right"
 msgstr "Diaporama, miniatures à droite"
 
-#: inc/woocommerce.php:142
+#: inc/woocommerce.php:152
 msgid "Stacked images, thumbnails on the left"
 msgstr "Images empilées, miniatures à gauche"
 
-#: inc/woocommerce.php:143
+#: inc/woocommerce.php:153
 msgid "Stacked images, thumbnails on the right"
 msgstr "Images empilées, miniatures à droite"
 
-#: inc/woocommerce.php:152
+#: inc/woocommerce.php:162
 msgid "Zoom on the product image"
 msgstr "Zoom sur l'image du produit"
 
-#: inc/woocommerce.php:153
+#: inc/woocommerce.php:163
 msgid "Enlarges the image under the mouse; the magnifier button opens it in full screen. Without zoom, a click on the image opens it in full screen."
 msgstr "Agrandit l'image sous la souris ; la loupe l'ouvre en plein écran. Sans zoom, un clic sur l'image l'ouvre en plein écran."
 
 #. translators: %d: image number.
-#: inc/woocommerce.php:532
+#: inc/woocommerce.php:542
 #, php-format
 msgid "Image %d"
 msgstr "Image %d"
 
-#: inc/woocommerce.php:221
-#: inc/woocommerce.php:316
+#: inc/woocommerce.php:231
+#: inc/woocommerce.php:326
 msgid "Breadcrumb"
 msgstr "Fil d’Ariane"
 
-#: inc/woocommerce.php:222
+#: inc/woocommerce.php:232
 msgid "On product pages, categories and tags."
 msgstr "Sur les fiches produit, les catégories et les étiquettes."
 
-#: inc/customizer.php:426
+#: inc/customizer.php:439
 msgid "Whole site"
 msgstr "Tout le site"
 
-#: inc/customizer.php:427
+#: inc/customizer.php:440
 msgid "Posts"
 msgstr "Articles"
 
-#: inc/customizer.php:428
+#: inc/customizer.php:441
 msgid "Pages"
 msgstr "Pages"
 
-#: inc/customizer.php:431
+#: inc/customizer.php:444
 msgid "Products (results shown as a shop page)"
 msgstr "Produits (résultats affichés comme une page boutique)"
 
-#: inc/customizer.php:437
+#: inc/customizer.php:450
 msgid "Search in"
 msgstr "Chercher dans"
 
-#: inc/customizer.php:438
+#: inc/customizer.php:451
 msgid "Content searched by every search form of the site (header, 404 page)."
 msgstr "Contenu cherché par tous les formulaires de recherche du site (header, page 404)."
 
-#: inc/customizer.php:351
+#: inc/customizer.php:364
 msgid "Menu button on the left: logo and Menu button, menu and tools on the right"
 msgstr "Bouton Menu à gauche : logo et bouton Menu, menu et outils à droite"
 
-#: inc/customizer.php:396
+#: inc/customizer.php:409
 msgid "Hide the header when scrolling down"
 msgstr "Cacher le header en descendant"
 
-#: inc/customizer.php:397
+#: inc/customizer.php:410
 msgid "The header slides away when scrolling down and comes back when scrolling up or at the bottom of the page. Works with or without the sticky header."
 msgstr "Le header glisse hors de l’écran quand on descend, et revient quand on remonte ou en bas de la page. Avec ou sans header fixe au défilement."
 
@@ -1059,72 +1059,72 @@ msgstr "Liste de liens"
 msgid "Sticky first column"
 msgstr "Première colonne collante"
 
-#: inc/editor.php:53
+#: inc/editor.php:46
 msgid "Primary to Dark (diagonal)"
 msgstr "Principale vers Sombre (diagonale)"
 
-#: inc/editor.php:54
+#: inc/editor.php:47
 msgid "Primary to Secondary (diagonal)"
 msgstr "Principale vers Secondaire (diagonale)"
 
-#: inc/editor.php:55
+#: inc/editor.php:48
 msgid "Background to Light"
 msgstr "Fond du site vers Clair"
 
-#: inc/editor.php:56
+#: inc/editor.php:49
 msgid "Dark to Secondary"
 msgstr "Sombre vers Secondaire"
 
-#: inc/global-sections.php:215
+#: inc/global-sections.php:243
 msgid "Location and conditions"
 msgstr "Emplacement et conditions"
 
-#: inc/global-sections.php:233
+#: inc/global-sections.php:261
 msgid "Location"
 msgstr "Emplacement"
 
-#: inc/global-sections.php:235
-#: inc/global-sections.php:367
+#: inc/global-sections.php:263
+#: inc/global-sections.php:395
 msgid "No location (mega menu or called by code)"
 msgstr "Aucun emplacement (mega menu ou appel par code)"
 
-#: inc/global-sections.php:242
+#: inc/global-sections.php:270
 msgid "Priority"
 msgstr "Priorité"
 
-#: inc/global-sections.php:244
+#: inc/global-sections.php:272
 msgid "Lower = shown before the other sections of the same location."
 msgstr "Plus petit = affichée avant les autres sections du même emplacement."
 
-#: inc/global-sections.php:247
+#: inc/global-sections.php:275
 msgid "Where to show it"
 msgstr "Où l'afficher"
 
-#: inc/global-sections.php:250
+#: inc/global-sections.php:278
 msgid "On the whole site"
 msgstr "Sur tout le site"
 
-#: inc/global-sections.php:251
+#: inc/global-sections.php:279
 msgid "Only on…"
 msgstr "Seulement sur…"
 
-#: inc/global-sections.php:252
+#: inc/global-sections.php:280
 msgid "Everywhere except…"
 msgstr "Partout sauf sur…"
 
-#: inc/global-sections.php:259
+#: inc/global-sections.php:287
 msgid "Content types"
 msgstr "Types de contenus"
 
-#: inc/global-sections.php:269
+#: inc/global-sections.php:297
 msgid "Content of this type and its list pages (blog, categories, shop…)."
 msgstr "Les contenus de ce type et leurs pages de liste (blog, catégories, boutique…)."
 
-#: inc/global-sections.php:273
+#: inc/global-sections.php:301
 msgid "Specific content (IDs)"
 msgstr "Contenus précis (ID)"
 
-#: inc/global-sections.php:275
+#: inc/global-sections.php:303
 msgid "IDs separated by commas: a page, the blog page, the shop page…"
 msgstr "ID séparés par des virgules : une page, la page du blog, la boutique…"
 
@@ -1238,35 +1238,35 @@ msgctxt "Pattern description"
 msgid "Surtitre, titre, texte et deux boutons."
 msgstr "Surtitre, titre, texte et deux boutons."
 
-#: assets/js/editor.js:45
+#: assets/js/editor.js:47
 msgid "Scroll animation"
 msgstr "Animation au défilement"
 
-#: assets/js/editor.js:46
+#: assets/js/editor.js:48
 msgid "Never on the first section of the page."
 msgstr "Jamais sur la première section de la page."
 
-#: assets/js/editor.js:50
+#: assets/js/editor.js:52
 msgid "Fade up"
 msgstr "Apparition vers le haut"
 
-#: assets/js/editor.js:52
+#: assets/js/editor.js:54
 msgid "Zoom"
 msgstr "Zoom"
 
-#: assets/js/editor.js:53
+#: assets/js/editor.js:55
 msgid "Cascade (one item after another)"
 msgstr "Cascade (un élément après l'autre)"
 
-#: assets/js/editor.js:65
+#: assets/js/editor.js:67
 msgid "Background image only. Not with the fixed background option."
 msgstr "Image de fond seulement. Pas avec l'option d'arrière-plan fixe."
 
-#: assets/js/editor.js:79
+#: assets/js/editor.js:81
 msgid "Play the video on mobile"
 msgstr "Lire la vidéo sur mobile"
 
-#: assets/js/editor.js:80
+#: assets/js/editor.js:82
 msgid "Off: the poster image stays alone on mobile. Set a poster image in the cover settings."
 msgstr "Désactivé : l'image de prévisualisation reste seule sur mobile. Choisir une image de prévisualisation dans les réglages de la Couverture."
 
@@ -1449,3 +1449,23 @@ msgstr "Section"
 msgctxt "Space size name"
 msgid "Grande section"
 msgstr "Grande section"
+
+#: inc/customizer.php:520
+msgid "Menu button animation"
+msgstr "Animation du bouton Menu"
+
+#: inc/customizer.php:521
+msgid "How the menu button turns into a close button. Its speed is set in the child theme."
+msgstr "Comment le bouton Menu devient un bouton fermer. Sa vitesse se règle dans le thème enfant."
+
+#: inc/customizer.php:144
+msgid "One by one: the lines slide away one after the other, then the cross is drawn"
+msgstr "Un par un : les traits se retirent l'un après l'autre, puis la croix se trace"
+
+#: inc/customizer.php:145
+msgid "Together: the lines slide away all at once, then the cross is drawn"
+msgstr "Ensemble : les traits se retirent en même temps, puis la croix se trace"
+
+#: inc/customizer.php:146
+msgid "Gather: the lines join in the middle, then turn into a cross"
+msgstr "Rassemblés : les traits se rejoignent au milieu, puis pivotent en croix"

@@ -157,6 +157,7 @@ Les écrans Design (éditeur du site) et Polices, faits pour les thèmes en bloc
 | | Lien vers le compte : icône vers la page « Mon compte » de WooCommerce, à côté du panier | non |
 | MRZ Theme > Mobile header | Header sticky sur mobile | oui |
 | | Menu mobile : panneau à droite, panneau à gauche, plein écran, ou déroulé sous le header (le burger ouvre et ferme). Le parent ne pose que la position et l'ouverture ; fond, flou, survol se règlent dans l'enfant | panneau à droite |
+| | Animation du bouton Menu : un par un (les traits se retirent l'un après l'autre, puis la croix se trace), ensemble (les traits se retirent en même temps, puis la croix se trace) ou rassemblés (les traits se rejoignent au milieu, puis pivotent en croix). Rythme : `--mrz-burger-duration` dans l'enfant | un par un |
 | | Point de rupture mobile (px) : à augmenter si le menu a beaucoup d'entrées | 1000 |
 | MRZ Theme > Page transitions | Transitions animées entre les pages, sans JavaScript ; désactivées pour les visiteurs qui limitent les animations | non |
 | | Effet : fondu, glissement, rideau (la page s'efface en balayant) ou zoom ; durée (ms). En deux temps : la page disparaît sur une couleur, puis la suivante arrive, sans superposition | fondu, 300 |

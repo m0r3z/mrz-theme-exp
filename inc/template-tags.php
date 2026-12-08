@@ -141,11 +141,15 @@ function mrz_theme_header_tools() {
 // Bouton du menu mobile (panneau) ; $always : aussi sur ordinateur, quel que soit le réglage.
 function mrz_theme_menu_button( $always = false ) {
 	$extra_class = ! $always && 'none' === mrz_theme_menu_button_desktop() ? ' mrz-mobile-only' : '';
+	$animation   = mrz_theme_option( 'burger_animation' );
+	$extra_class .= ' mrz-burger--' . ( array_key_exists( $animation, mrz_theme_burger_animations() ) ? $animation : 'lines' );
 	?>
 	<button type="button" class="mrz-burger<?php echo esc_attr( $extra_class ); ?>" data-mrz-menu-toggle aria-controls="mrz-mobile-menu" aria-expanded="false">
 		<span class="mrz-burger__icon">
-			<svg class="mrz-burger__open" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-			<svg class="mrz-burger__close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+				<g class="mrz-burger__open"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></g>
+				<g class="mrz-burger__close"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></g>
+			</svg>
 		</span>
 		<?php if ( mrz_theme_option( 'menu_button_label' ) ) : ?>
 			<?php // Libellé visible : il sert aussi de nom au bouton (RGAA 11.9, l'état vient d'aria-expanded). ?>

@@ -472,31 +472,131 @@
 		cursor: pointer;
 	}
 
-	/* Burger : les trois traits deviennent une croix quand le menu est ouvert. */
+	/*
+	 * Burger : un SVG, traits dans .mrz-burger__open, croix dans .mrz-burger__close.
+	 * Une animation par classe .mrz-burger--<effet> (Customizer, mrz_theme_burger_animations()).
+	 * Rythme commun : --mrz-burger-duration, découpé en cinq temps.
+	 */
 	.mrz-burger__icon {
-		display: grid;
-		width: 24px;
-		height: 24px;
+		display: inline-flex;
+		--mrz-burger-step: calc(var(--mrz-burger-duration) / 5);
 	}
 
-	.mrz-burger__icon svg {
-		grid-area: 1 / 1;
-		transition: opacity 0.3s var(--mrz-ease), rotate 0.3s var(--mrz-ease);
+	.mrz-burger__icon path {
+		transform-box: fill-box;
+		transition: scale var(--mrz-burger-step) var(--mrz-ease);
 	}
 
-	.mrz-burger__close,
-	.mrz-burger[aria-expanded="true"] .mrz-burger__open {
+	/* Croix tracée (Un par un, Ensemble) : chaque branche part de son coin du haut. */
+	:is(.mrz-burger--lines, .mrz-burger--split) .mrz-burger__close path {
+		scale: 0;
+	}
+
+	:is(.mrz-burger--lines, .mrz-burger--split) .mrz-burger__close path:first-child {
+		transform-origin: left top;
+	}
+
+	:is(.mrz-burger--lines, .mrz-burger--split) .mrz-burger__close path:last-child {
+		transform-origin: right top;
+		transition-delay: var(--mrz-burger-step);
+	}
+
+	:is(.mrz-burger--lines, .mrz-burger--split)[aria-expanded="true"] .mrz-burger__close path {
+		scale: 1;
+	}
+
+	:is(.mrz-burger--lines, .mrz-burger--split)[aria-expanded="true"] .mrz-burger__open path {
+		scale: 0 1;
+	}
+
+	/* Un par un : les traits se rétractent vers la droite l'un après l'autre, puis la croix se trace. */
+	.mrz-burger--lines .mrz-burger__open path {
+		transform-origin: right center;
+		transition-delay: calc(var(--mrz-burger-step) * 2.5);
+	}
+
+	.mrz-burger--lines[aria-expanded="true"] .mrz-burger__open path:nth-child(1) {
+		transition-delay: calc(var(--mrz-burger-step) * 0.5);
+	}
+
+	.mrz-burger--lines[aria-expanded="true"] .mrz-burger__open path:nth-child(2) {
+		transition-delay: calc(var(--mrz-burger-step) * 1.25);
+	}
+
+	.mrz-burger--lines[aria-expanded="true"] .mrz-burger__open path:nth-child(3) {
+		transition-delay: calc(var(--mrz-burger-step) * 2);
+	}
+
+	.mrz-burger--lines[aria-expanded="true"] .mrz-burger__close path:first-child {
+		transition-delay: calc(var(--mrz-burger-step) * 3);
+	}
+
+	.mrz-burger--lines[aria-expanded="true"] .mrz-burger__close path:last-child {
+		transition-delay: calc(var(--mrz-burger-step) * 4);
+	}
+
+	/* Ensemble : les trois traits se retirent en même temps (gauche, centre, droite), puis la croix se trace. */
+	.mrz-burger--split .mrz-burger__open path {
+		transition-delay: calc(var(--mrz-burger-step) * 2.5);
+	}
+
+	.mrz-burger--split .mrz-burger__open path:nth-child(1) {
+		transform-origin: left center;
+	}
+
+	.mrz-burger--split .mrz-burger__open path:nth-child(2) {
+		transform-origin: center;
+	}
+
+	.mrz-burger--split .mrz-burger__open path:nth-child(3) {
+		transform-origin: right center;
+	}
+
+	.mrz-burger--split[aria-expanded="true"] .mrz-burger__open path {
+		transition-delay: 0s;
+	}
+
+	.mrz-burger--split[aria-expanded="true"] .mrz-burger__close path:first-child {
+		transition-delay: calc(var(--mrz-burger-step) * 1.5);
+	}
+
+	.mrz-burger--split[aria-expanded="true"] .mrz-burger__close path:last-child {
+		transition-delay: calc(var(--mrz-burger-step) * 2.5);
+	}
+
+	/* Rassemblés : les traits du haut et du bas rejoignent celui du milieu, puis pivotent en croix. */
+	.mrz-burger--collapse .mrz-burger__close {
+		display: none;
+	}
+
+	.mrz-burger--collapse .mrz-burger__open path {
+		--mrz-burger-move: calc(var(--mrz-burger-step) * 1.5);
+		transform-origin: center;
+		transition: translate var(--mrz-burger-move) var(--mrz-ease) var(--mrz-burger-move), rotate var(--mrz-burger-move) var(--mrz-ease), opacity calc(var(--mrz-burger-step) / 4) var(--mrz-ease) var(--mrz-burger-move);
+	}
+
+	.mrz-burger--collapse[aria-expanded="true"] .mrz-burger__open path {
+		transition: translate var(--mrz-burger-move) var(--mrz-ease), rotate var(--mrz-burger-move) var(--mrz-ease) var(--mrz-burger-move), opacity calc(var(--mrz-burger-step) / 4) var(--mrz-ease) var(--mrz-burger-move);
+	}
+
+	.mrz-burger--collapse[aria-expanded="true"] .mrz-burger__open path:nth-child(1) {
+		translate: 0 6px;
+		rotate: -45deg;
+	}
+
+	.mrz-burger--collapse[aria-expanded="true"] .mrz-burger__open path:nth-child(2) {
 		opacity: 0;
-		rotate: -90deg;
 	}
 
-	.mrz-burger[aria-expanded="true"] .mrz-burger__close {
-		opacity: 1;
-		rotate: none;
+	.mrz-burger--collapse[aria-expanded="true"] .mrz-burger__open path:nth-child(3) {
+		translate: 0 -6px;
+		rotate: 45deg;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.mrz-burger__icon svg {
+		.mrz-burger__icon path,
+		.mrz-burger--collapse .mrz-burger__open path,
+		.mrz-burger--collapse[aria-expanded="true"] .mrz-burger__open path {
 			transition: none;
 		}
 	}

@@ -41,6 +41,7 @@ function mrz_theme_option_defaults() {
 		'mobile_sticky'             => true,
 		'mobile_breakpoint'         => 1000,
 		'mobile_menu_style'         => 'right',
+		'burger_animation'          => 'lines',
 		'transition_enabled'        => false,
 		'transition_effect'         => 'fade',
 		'transition_duration'       => 300,

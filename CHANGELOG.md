@@ -1,5 +1,10 @@
 # Changelog
 
+## Non publié
+
+- Burger : nouvelle animation, au choix dans Customizer > Header mobile > « Animation du bouton Menu ». « Un par un » (par défaut) : les traits se retirent l'un après l'autre, puis la croix se trace. « Ensemble » : les traits se retirent en même temps, puis la croix se trace. « Rassemblés » : les traits se rejoignent au milieu, puis pivotent en croix. À la fermeture, l'inverse. Rythme dans l'enfant : `--mrz-burger-duration` (1 s). Remplace le fondu avec rotation, retiré.
+- Burger : un seul SVG au lieu de deux ; les classes `.mrz-burger__open` (traits) et `.mrz-burger__close` (croix) restent, sur ses deux groupes. Le bouton porte la classe `.mrz-burger--<effet>` : un nouvel effet n'est qu'un choix de plus et son CSS.
+
 ## 1.0.1 (07/12/2026)
 
 - Carrousel : les textes pour lecteurs d'écran placés dans une diapositive (ceux que WooCommerce ajoute aux cartes produit) ne prennent plus la hauteur de la carte. Ils dépassaient sous la piste, qui devenait défilable en hauteur : à la molette, le haut des cartes était coupé. La règle des blocs d'une diapositive (`height: 100%`, `margin: 0`) garde sa priorité : les réglages d'un enfant passent toujours devant.

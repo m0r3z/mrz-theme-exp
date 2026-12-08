@@ -135,6 +135,19 @@ function mrz_theme_print_icon_filters() {
 add_action( 'wp_body_open', 'mrz_theme_print_icon_filters' );
 
 /**
+ * Animations du burger : valeur => libellé. Un nouvel effet = une entrée ici et son CSS (.mrz-burger--<valeur>).
+ *
+ * @return array
+ */
+function mrz_theme_burger_animations() {
+	return array(
+		'lines'    => __( 'One by one: the lines slide away one after the other, then the cross is drawn', 'mrz-theme-exp' ),
+		'split'    => __( 'Together: the lines slide away all at once, then the cross is drawn', 'mrz-theme-exp' ),
+		'collapse' => __( 'Gather: the lines join in the middle, then turn into a cross', 'mrz-theme-exp' ),
+	);
+}
+
+/**
  * Styles du menu mobile : valeur => libellé.
  *
  * @return array
@@ -497,6 +510,18 @@ function mrz_theme_customize_register( $wp_customize ) {
 			'section'     => 'mrz_mobile',
 			'type'        => 'radio',
 			'choices'     => mrz_theme_mobile_menu_styles(),
+		)
+	);
+
+	mrz_theme_add_setting( $wp_customize, 'burger_animation', 'mrz_theme_sanitize_choice' );
+	$wp_customize->add_control(
+		'mrz_burger_animation',
+		array(
+			'label'       => __( 'Menu button animation', 'mrz-theme-exp' ),
+			'description' => __( 'How the menu button turns into a close button. Its speed is set in the child theme.', 'mrz-theme-exp' ),
+			'section'     => 'mrz_mobile',
+			'type'        => 'radio',
+			'choices'     => mrz_theme_burger_animations(),
 		)
 	);
 
