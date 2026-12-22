@@ -1,6 +1,6 @@
 # Changelog
 
-## Non publié
+## 1.2.1 (22/12/2026)
 
 - Lightbox : une image ou une vidéo sans légende est centrée dans l'écran. La légende masquée ne réservait pas d'espace en bas : une image haute touchait le bord de l'écran. La hauteur de la barre du haut est maintenant réservée en bas.
 
