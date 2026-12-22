@@ -1488,6 +1488,11 @@
 		overflow: hidden;
 	}
 
+	/* Sans légende : la hauteur de la barre du haut est réservée en bas, l'image reste centrée dans l'écran. */
+	.mrz-lightbox:not(.is-zoomed) .mrz-lightbox__stage:has(+ .mrz-lightbox__caption[hidden]) {
+		padding-bottom: calc(var(--mrz-carousel-button-size) + 2 * var(--mrz-space-sm));
+	}
+
 	.mrz-lightbox__image {
 		max-width: 100%;
 		max-height: 100%;

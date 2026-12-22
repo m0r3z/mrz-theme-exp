@@ -1,5 +1,9 @@
 # Changelog
 
+## Non publié
+
+- Lightbox : une image ou une vidéo sans légende est centrée dans l'écran. La légende masquée ne réservait pas d'espace en bas : une image haute touchait le bord de l'écran. La hauteur de la barre du haut est maintenant réservée en bas.
+
 ## 1.2.0 (08/12/2026)
 
 - Menu mobile : les sous-menus se déroulent et s'enroulent en douceur (hauteur et fondu) au lieu d'apparaître d'un coup ; le chevron pivote au même rythme. Durée dans l'enfant : `--mrz-mobile-submenu-duration` (0,3 s). Rien ne bouge si le visiteur limite les animations.
